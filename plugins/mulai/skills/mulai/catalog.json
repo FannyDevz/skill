@@ -2551,9 +2551,9 @@
 },
 {
 "name": "yt-dlp",
-"repository": "FannyDevz/skill-aio",
-"repository_url": "https://github.com/FannyDevz/skill-aio",
-"skill_url": "https://github.com/FannyDevz/skill-aio/tree/main/plugins/yt-dlp/skills/yt-dlp",
+"repository": "FannyDevz/skill",
+"repository_url": "https://github.com/FannyDevz/skill",
+"skill_url": "https://github.com/FannyDevz/skill/tree/main/plugins/yt-dlp/skills/yt-dlp",
 "category": "Video, Audio & Visual",
 "description": "Unduh video, audio, dan subtitle dari YouTube, TikTok, dan situs lain dengan yt-dlp."
 }

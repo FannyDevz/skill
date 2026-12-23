@@ -5,7 +5,7 @@ Kumpulan skill AI all-in-one untuk Claude Code. Repo ini tidak menyalin skill or
 ## Cara pakai (pilih skill sesuai kebutuhan)
 
 ```bash
-claude plugin marketplace add FannyDevz/skill-aio
+claude plugin marketplace add FannyDevz/skill
 claude plugin install mulai@skill-aio
 ```
 
@@ -16,7 +16,7 @@ Di Claude Code, ketik `/mulai:mulai` atau bilang "aku mau bikin ...". Claude men
 ## Pasang langsung tanpa memilih
 
 ```bash
-claude plugin marketplace add FannyDevz/skill-aio
+claude plugin marketplace add FannyDevz/skill
 claude plugin install aio@skill-aio                # semuanya
 ```
 
