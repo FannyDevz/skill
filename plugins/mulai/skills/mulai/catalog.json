@@ -1,0 +1,2553 @@
+{
+"updated_at": "2026-12-23",
+"install_note": "Periksa README dan dependensi tiap repository sebelum instalasi. Beberapa skill video/media memerlukan API key atau aplikasi eksternal.",
+"presets": [
+{
+"description": "Desain, React, pengujian, SEO, sampai deploy.",
+"icon": "🌐",
+"id": "web",
+"skills": [
+"anthropics/skills::frontend-design",
+"vercel-labs/agent-skills::web-design-guidelines",
+"vercel-labs/agent-skills::vercel-react-best-practices",
+"anthropics/skills::webapp-testing",
+"vercel-labs/agent-skills::deploy-to-vercel",
+"coreyhaines31/marketingskills::seo-audit",
+"obra/superpowers::systematic-debugging",
+"obra/superpowers::verification-before-completion"
+],
+"title": "Pembuatan web"
+},
+{
+"description": "Copy, media sosial, email, iklan, dan SEO konten.",
+"icon": "📣",
+"id": "marketing",
+"skills": [
+"coreyhaines31/marketingskills::content-strategy",
+"coreyhaines31/marketingskills::copywriting",
+"coreyhaines31/marketingskills::copy-editing",
+"coreyhaines31/marketingskills::social",
+"coreyhaines31/marketingskills::emails",
+"coreyhaines31/marketingskills::ad-creative",
+"coreyhaines31/marketingskills::ai-seo",
+"JuliusBrussee/skills::deslopify"
+],
+"title": "Konten marketing"
+},
+{
+"description": "Rencana belajar, penilaian, rubrik, dan materi ajar.",
+"icon": "🎓",
+"id": "education",
+"skills": [
+"learning-commons-org/agent-skills::k12-lesson-plan-creation",
+"learning-commons-org/agent-skills::k12-check-for-understanding",
+"learning-commons-org/agent-skills::k12-lesson-differentiation",
+"GarethManning/education-agent-skills::backwards-design-unit-planner",
+"GarethManning/education-agent-skills::criterion-referenced-rubric-generator",
+"mattpocock/skills::teach",
+"anthropics/skills::pptx",
+"zarazhangrui/frontend-slides::frontend-slides"
+],
+"title": "Konten edukasi"
+},
+{
+"description": "Gameplay, grafis, UI, performa, dan rilis game browser.",
+"icon": "🎮",
+"id": "webgame",
+"skills": [
+"majidmanzarpour/threejs-game-skills::threejs-game-director",
+"majidmanzarpour/threejs-game-skills::threejs-gameplay-systems",
+"majidmanzarpour/threejs-game-skills::threejs-aaa-graphics-builder",
+"majidmanzarpour/threejs-game-skills::threejs-game-ui-designer",
+"majidmanzarpour/threejs-game-skills::threejs-qa-release",
+"CloudAI-X/threejs-skills::threejs-performance",
+"PlayableIntelligence/game-creator::phaser"
+],
+"title": "Web game"
+},
+{
+"description": "Riset multi-sumber, tinjauan pustaka, dan sitasi.",
+"icon": "🔎",
+"id": "research",
+"skills": [
+"199-biotechnologies/claude-deep-research-skill::deep-research",
+"K-Dense-AI/scientific-agent-skills::literature-review",
+"K-Dense-AI/scientific-agent-skills::citation-management",
+"K-Dense-AI/scientific-agent-skills::market-research-reports",
+"mattpocock/skills::research",
+"JuliusBrussee/skills::grill-me"
+],
+"title": "Riset"
+},
+{
+"description": "Baca dan olah PDF, Word, Excel, serta PowerPoint.",
+"icon": "📄",
+"id": "documents",
+"skills": [
+"anthropics/skills::pdf",
+"anthropics/skills::docx",
+"anthropics/skills::xlsx",
+"anthropics/skills::pptx",
+"K-Dense-AI/scientific-agent-skills::markitdown",
+"K-Dense-AI/scientific-agent-skills::statistical-analysis"
+],
+"title": "Analisa dokumen"
+},
+{
+"description": "Video berbasis kode dengan Remotion, Three.js, dan Blender.",
+"icon": "🧊",
+"id": "video3d",
+"skills": [
+"remotion-dev/skills::remotion-best-practices",
+"remotion-dev/skills::remotion-create",
+"remotion-dev/skills::remotion-render",
+"CloudAI-X/threejs-skills::threejs-fundamentals",
+"CloudAI-X/threejs-skills::threejs-animation",
+"CloudAI-X/threejs-skills::threejs-postprocessing",
+"CloudAI-X/threejs-skills::threejs-react-three-fiber",
+"ellmos-ai/skills::using-blender"
+],
+"title": "Video 3D"
+},
+{
+"description": "Naskah, suara, render, teks, dan aset media.",
+"icon": "🎬",
+"id": "video",
+"skills": [
+"salomonMuriel/media-production-skills::video-director",
+"salomonMuriel/media-production-skills::scriptwriting",
+"salomonMuriel/media-production-skills::voice-direction",
+"salomonMuriel/media-production-skills::sound-design",
+"heygen-com/hyperframes::hyperframes",
+"heygen-com/hyperframes::media-use",
+"remotion-dev/skills::remotion-captions"
+],
+"title": "Produksi video"
+},
+{
+"description": "Naskah, arahan suara, pembuatan voiceover, dan efek suara.",
+"icon": "🎙️",
+"id": "audio",
+"skills": [
+"salomonMuriel/media-production-skills::scriptwriting",
+"salomonMuriel/media-production-skills::voice-direction",
+"chenyuxiaojin/video-agent-skills::video-agent-voice",
+"heygen-com/hyperframes::media-use",
+"salomonMuriel/media-production-skills::sound-design"
+],
+"title": "Audio narasi & dialog"
+},
+{
+"description": "Motion graphics berbasis kode: HyperFrames, Remotion, shader, pixel effect, dan audio.",
+"icon": "🎞️",
+"id": "motion",
+"skills": [
+"heygen-com/hyperframes::hyperframes",
+"heygen-com/hyperframes::hyperframes-registry",
+"remotion-dev/skills::remotion-best-practices",
+"remotion-dev/skills::remotion-markup",
+"mromidev/claude-animated-shorts::cartoon-3d-short",
+"gokayfem/shader-skills::shader-art-coding",
+"patch-gg/pixelfx::pixelfx",
+"elevenlabs/skills::sound-effects",
+"elevenlabs/skills::music"
+],
+"title": "Motion video"
+},
+{
+"description": "Penyutradaraan, storyboard, dan prompt untuk video AI generatif (Seedance, ComfyUI).",
+"icon": "🎥",
+"id": "aifilm",
+"skills": [
+"wuwangzhang1216/DirectorSKILL::cinematic-director",
+"elementsix/elementsix-skills::seedance-storyboard",
+"zenstory-ai/drama-skills::short-drama",
+"zenstory-ai/drama-skills::short-drama-storyboard",
+"zenstory-ai/drama-skills::short-drama-video-prompts",
+"artokun/comfyui-mcp::comfyui-core",
+"artokun/comfyui-mcp::director",
+"elevenlabs/skills::text-to-speech"
+],
+"title": "Film & drama AI"
+},
+{
+"description": "Lirik, prompt Suno, musik ElevenLabs, dan mastering.",
+"icon": "🎵",
+"id": "music",
+"skills": [
+"bitwize-music-studio/claude-ai-music-skills::lyric-writer",
+"bitwize-music-studio/claude-ai-music-skills::suno-engineer",
+"bitwize-music-studio/claude-ai-music-skills::pronunciation-specialist",
+"elevenlabs/skills::music",
+"bitwize-music-studio/claude-ai-music-skills::mastering-engineer"
+],
+"title": "Musik AI"
+},
+{
+"description": "Perencanaan, TDD, debugging, dan code review.",
+"icon": "🛠️",
+"id": "coding",
+"skills": [
+"obra/superpowers::brainstorming",
+"obra/superpowers::writing-plans",
+"obra/superpowers::test-driven-development",
+"obra/superpowers::systematic-debugging",
+"obra/superpowers::requesting-code-review",
+"obra/superpowers::verification-before-completion"
+],
+"title": "Pengembangan software"
+},
+{
+"description": "Slide, poster, tema visual, dan gambar.",
+"icon": "🎨",
+"id": "design",
+"skills": [
+"anthropics/skills::pptx",
+"zarazhangrui/frontend-slides::frontend-slides",
+"anthropics/skills::theme-factory",
+"anthropics/skills::canvas-design",
+"salomonMuriel/media-production-skills::image-generation"
+],
+"title": "Presentasi & desain"
+},
+{
+"description": "Saring UI, teks, dan kode generik khas AI: skill inti antislop beserta semua turunannya.",
+"icon": "🧹",
+"id": "antislop",
+"skills": [
+"miqdadbadjuber/anti-slop::antislop",
+"miqdadbadjuber/anti-slop::antislop-ui",
+"miqdadbadjuber/anti-slop::antislop-copywriting",
+"miqdadbadjuber/anti-slop::antislop-human",
+"miqdadbadjuber/anti-slop::antislop-layoutmobile",
+"miqdadbadjuber/anti-slop::antislop-code"
+],
+"title": "Anti Slop"
+}
+],
+"skills": [
+{
+"name": "caveman",
+"repository": "JuliusBrussee/skills",
+"repository_url": "https://github.com/JuliusBrussee/skills",
+"skill_url": "https://github.com/JuliusBrussee/skills/tree/main/skills/caveman",
+"category": "Writing & Communication",
+"description": "Gaya komunikasi ringkas: menghapus basa-basi dan filler tanpa mengorbankan akurasi.",
+"rating": 4.9
+},
+{
+"name": "interface-kit",
+"repository": "JuliusBrussee/skills",
+"repository_url": "https://github.com/JuliusBrussee/skills",
+"skill_url": "https://github.com/JuliusBrussee/skills/tree/main/skills/interface-kit",
+"category": "Design & UI",
+"description": "Membantu membangun antarmuka dengan pola dan komponen UI yang konsisten.",
+"rating": 4.4
+},
+{
+"name": "grill-me",
+"repository": "JuliusBrussee/skills",
+"repository_url": "https://github.com/JuliusBrussee/skills",
+"skill_url": "https://github.com/JuliusBrussee/skills/tree/main/skills/grill-me",
+"category": "Thinking & Research",
+"description": "Menguji ide dengan pertanyaan tajam dan bertahap sebelum solusi diputuskan.",
+"rating": 4.8
+},
+{
+"name": "loop-factory",
+"repository": "JuliusBrussee/skills",
+"repository_url": "https://github.com/JuliusBrussee/skills",
+"skill_url": "https://github.com/JuliusBrussee/skills/tree/main/skills/loop-factory",
+"category": "Automation & Workflow",
+"description": "Membantu merancang workflow berulang/loop yang dapat dijalankan agen.",
+"rating": 4.3
+},
+{
+"name": "junior-to-senior",
+"repository": "JuliusBrussee/skills",
+"repository_url": "https://github.com/JuliusBrussee/skills",
+"skill_url": "https://github.com/JuliusBrussee/skills/tree/main/skills/junior-to-senior",
+"category": "Coding & Engineering",
+"description": "Meningkatkan kualitas pendekatan engineering dari level dasar ke praktik senior.",
+"rating": 4.5
+},
+{
+"name": "deslopify",
+"repository": "JuliusBrussee/skills",
+"repository_url": "https://github.com/JuliusBrussee/skills",
+"skill_url": "https://github.com/JuliusBrussee/skills/tree/main/skills/deslopify",
+"category": "Writing & Communication",
+"description": "Mengedit tulisan agar lebih natural, spesifik, dan bebas pola bahasa AI yang klise.",
+"rating": 4.9
+},
+{
+"name": "context-canary",
+"repository": "JuliusBrussee/skills",
+"repository_url": "https://github.com/JuliusBrussee/skills",
+"skill_url": "https://github.com/JuliusBrussee/skills/tree/main/skills/context-canary",
+"category": "Thinking & Research",
+"description": "Mendeteksi risiko konteks yang hilang atau asumsi yang belum tervalidasi.",
+"rating": 4.3
+},
+{
+"name": "last-20-percent",
+"repository": "JuliusBrussee/skills",
+"repository_url": "https://github.com/JuliusBrussee/skills",
+"skill_url": "https://github.com/JuliusBrussee/skills/tree/main/skills/last-20-percent",
+"category": "Productivity",
+"description": "Mendorong penyelesaian detail akhir, polish, dan pemeriksaan sebelum pekerjaan dianggap selesai.",
+"rating": 4.6
+},
+{
+"name": "ab-testing",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ab-testing",
+"category": "Marketing & Growth",
+"description": "Merancang eksperimen A/B, hipotesis, metrik, dan evaluasi hasil.",
+"rating": 4.4
+},
+{
+"name": "ad-creative",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ad-creative",
+"category": "Video, Audio & Visual",
+"description": "Membuat konsep dan variasi materi iklan.",
+"rating": 4.4
+},
+{
+"name": "ads",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ads",
+"category": "Marketing & Growth",
+"description": "Merencanakan dan mengoptimalkan kampanye iklan berbayar.",
+"rating": 4.4
+},
+{
+"name": "ai-seo",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo",
+"category": "Marketing & Growth",
+"description": "Mengoptimalkan visibilitas konten di mesin pencari dan jawaban AI.",
+"rating": 4.4
+},
+{
+"name": "analytics",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics",
+"category": "Analytics & Operations",
+"description": "Menganalisis performa pemasaran dan metrik bisnis.",
+"rating": 4.4
+},
+{
+"name": "aso",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/aso",
+"category": "Marketing & Growth",
+"description": "Mengoptimalkan halaman dan visibilitas aplikasi di app store.",
+"rating": 4.4
+},
+{
+"name": "attribution",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/attribution",
+"category": "Analytics & Operations",
+"description": "Menganalisis kontribusi kanal terhadap konversi.",
+"rating": 4.4
+},
+{
+"name": "churn-prevention",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/churn-prevention",
+"category": "Marketing & Growth",
+"description": "Mengidentifikasi risiko churn dan merancang strategi retensi.",
+"rating": 4.4
+},
+{
+"name": "co-marketing",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/co-marketing",
+"category": "Marketing & Growth",
+"description": "Merancang kampanye kolaborasi antarbrand.",
+"rating": 4.4
+},
+{
+"name": "cold-email",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/cold-email",
+"category": "Writing & Communication",
+"description": "Menyusun email prospek yang relevan dan personal.",
+"rating": 4.4
+},
+{
+"name": "community-marketing",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/community-marketing",
+"category": "Marketing & Growth",
+"description": "Membangun dan mengembangkan komunitas pelanggan.",
+"rating": 4.4
+},
+{
+"name": "competitor-profiling",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/competitor-profiling",
+"category": "Marketing & Growth",
+"description": "Membuat profil pesaing dan membandingkan strategi mereka.",
+"rating": 4.4
+},
+{
+"name": "competitors",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/competitors",
+"category": "Marketing & Growth",
+"description": "Melakukan analisis kompetitor dan positioning.",
+"rating": 4.4
+},
+{
+"name": "content-strategy",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/content-strategy",
+"category": "Marketing & Growth",
+"description": "Menyusun strategi konten berdasarkan audiens dan tujuan.",
+"rating": 4.4
+},
+{
+"name": "conversion-tracking",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/conversion-tracking",
+"category": "Analytics & Operations",
+"description": "Merancang dan memeriksa tracking konversi.",
+"rating": 4.4
+},
+{
+"name": "copy-editing",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/copy-editing",
+"category": "Writing & Communication",
+"description": "Mengedit copy agar jelas, tajam, dan konsisten.",
+"rating": 4.4
+},
+{
+"name": "copywriting",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting",
+"category": "Writing & Communication",
+"description": "Menulis copy pemasaran untuk landing page, headline, dan CTA.",
+"rating": 4.7
+},
+{
+"name": "cro",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro",
+"category": "Marketing & Growth",
+"description": "Mengaudit dan meningkatkan conversion rate website.",
+"rating": 4.7
+},
+{
+"name": "customer-research",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/customer-research",
+"category": "Marketing & Growth",
+"description": "Menggali kebutuhan, masalah, dan bahasa pelanggan.",
+"rating": 4.7
+},
+{
+"name": "directory-submissions",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/directory-submissions",
+"category": "Marketing & Growth",
+"description": "Menyusun strategi listing ke direktori yang relevan.",
+"rating": 4.4
+},
+{
+"name": "emails",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/emails",
+"category": "Writing & Communication",
+"description": "Merancang email marketing dan lifecycle campaigns.",
+"rating": 4.4
+},
+{
+"name": "events",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/events",
+"category": "Marketing & Growth",
+"description": "Merencanakan event sebagai kanal pemasaran dan pipeline.",
+"rating": 4.4
+},
+{
+"name": "free-tools",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/free-tools",
+"category": "Marketing & Growth",
+"description": "Merancang tools gratis untuk akuisisi dan lead generation.",
+"rating": 4.4
+},
+{
+"name": "image",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/image",
+"category": "Video, Audio & Visual",
+"description": "Membuat brief dan aset visual pemasaran.",
+"rating": 4.4
+},
+{
+"name": "influencer-marketing",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/influencer-marketing",
+"category": "Marketing & Growth",
+"description": "Merancang program influencer dan creator marketing.",
+"rating": 4.4
+},
+{
+"name": "launch",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/launch",
+"category": "Marketing & Growth",
+"description": "Menyusun rencana peluncuran produk atau fitur.",
+"rating": 4.4
+},
+{
+"name": "lead-magnets",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/lead-magnets",
+"category": "Marketing & Growth",
+"description": "Membuat lead magnet untuk mengumpulkan prospek berkualitas.",
+"rating": 4.4
+},
+{
+"name": "link-building",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/link-building",
+"category": "Marketing & Growth",
+"description": "Mendapatkan backlink dan mention yang relevan.",
+"rating": 4.4
+},
+{
+"name": "marketing-council",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-council",
+"category": "Marketing & Growth",
+"description": "Membantu mengevaluasi keputusan dan strategi pemasaran.",
+"rating": 4.4
+},
+{
+"name": "marketing-ideas",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-ideas",
+"category": "Marketing & Growth",
+"description": "Menghasilkan ide pemasaran yang dapat dieksekusi.",
+"rating": 4.4
+},
+{
+"name": "marketing-loops",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-loops",
+"category": "Marketing & Growth",
+"description": "Merancang growth loop dan mekanisme pertumbuhan berulang.",
+"rating": 4.4
+},
+{
+"name": "marketing-plan",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-plan",
+"category": "Marketing & Growth",
+"description": "Membuat rencana pemasaran dengan prioritas dan KPI.",
+"rating": 4.4
+},
+{
+"name": "marketing-psychology",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-psychology",
+"category": "Marketing & Growth",
+"description": "Menerapkan prinsip psikologi dalam pesan dan penawaran.",
+"rating": 4.4
+},
+{
+"name": "offers",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/offers",
+"category": "Marketing & Growth",
+"description": "Menyusun penawaran produk yang menarik dan jelas.",
+"rating": 4.4
+},
+{
+"name": "onboarding",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/onboarding",
+"category": "Marketing & Growth",
+"description": "Meningkatkan pengalaman onboarding dan aktivasi pengguna.",
+"rating": 4.4
+},
+{
+"name": "paywalls",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/paywalls",
+"category": "Marketing & Growth",
+"description": "Mengoptimalkan paywall dan strategi konversi berlangganan.",
+"rating": 4.4
+},
+{
+"name": "popups",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/popups",
+"category": "Marketing & Growth",
+"description": "Mendesain popup dan banner untuk konversi.",
+"rating": 4.4
+},
+{
+"name": "pricing",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/pricing",
+"category": "Marketing & Growth",
+"description": "Menganalisis dan merancang strategi harga.",
+"rating": 4.4
+},
+{
+"name": "product-marketing",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/product-marketing",
+"category": "Marketing & Growth",
+"description": "Menyusun positioning, messaging, dan go-to-market.",
+"rating": 4.7
+},
+{
+"name": "programmatic-seo",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/programmatic-seo",
+"category": "Marketing & Growth",
+"description": "Membuat halaman SEO berbasis template dan data.",
+"rating": 4.4
+},
+{
+"name": "prospecting",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/prospecting",
+"category": "Marketing & Growth",
+"description": "Menemukan dan memprioritaskan calon pelanggan.",
+"rating": 4.4
+},
+{
+"name": "public-relations",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/public-relations",
+"category": "Writing & Communication",
+"description": "Membantu pitching media dan strategi PR.",
+"rating": 4.4
+},
+{
+"name": "referrals",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/referrals",
+"category": "Marketing & Growth",
+"description": "Merancang program referral dan word-of-mouth.",
+"rating": 4.4
+},
+{
+"name": "reverse-engineer-marketing",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/reverse-engineer-marketing",
+"category": "Marketing & Growth",
+"description": "Menganalisis cara kompetitor memperoleh pelanggan dan bertumbuh.",
+"rating": 4.4
+},
+{
+"name": "revops",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops",
+"category": "Analytics & Operations",
+"description": "Menyelaraskan proses revenue, data, dan operasi penjualan.",
+"rating": 4.4
+},
+{
+"name": "sales-enablement",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/sales-enablement",
+"category": "Marketing & Growth",
+"description": "Membuat materi dan dukungan untuk tim sales.",
+"rating": 4.4
+},
+{
+"name": "schema",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/schema",
+"category": "Marketing & Growth",
+"description": "Menerapkan structured data/schema untuk SEO.",
+"rating": 4.4
+},
+{
+"name": "seo-audit",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit",
+"category": "Marketing & Growth",
+"description": "Mengaudit masalah teknis dan konten SEO.",
+"rating": 4.7
+},
+{
+"name": "site-architecture",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/site-architecture",
+"category": "Marketing & Growth",
+"description": "Menyusun struktur situs dan internal linking.",
+"rating": 4.4
+},
+{
+"name": "signup",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/signup",
+"category": "Marketing & Growth",
+"description": "Mengoptimalkan alur pendaftaran pengguna.",
+"rating": 4.4
+},
+{
+"name": "sms",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/sms",
+"category": "Writing & Communication",
+"description": "Menyusun strategi pesan SMS untuk lifecycle marketing.",
+"rating": 4.4
+},
+{
+"name": "social",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/social",
+"category": "Writing & Communication",
+"description": "Membuat strategi konten dan distribusi media sosial.",
+"rating": 4.4
+},
+{
+"name": "video",
+"repository": "coreyhaines31/marketingskills",
+"repository_url": "https://github.com/coreyhaines31/marketingskills",
+"skill_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/video",
+"category": "Video, Audio & Visual",
+"description": "Merancang video pemasaran, brief, dan konsep produksi.",
+"rating": 4.4
+},
+{
+"name": "video-agent-producer",
+"repository": "chenyuxiaojin/video-agent-skills",
+"repository_url": "https://github.com/chenyuxiaojin/video-agent-skills",
+"skill_url": "https://github.com/chenyuxiaojin/video-agent-skills/tree/main/video-agent-producer",
+"category": "Video, Audio & Visual",
+"description": "Mengatur alur produksi video dari brief sampai publikasi.",
+"rating": 4.5
+},
+{
+"name": "video-agent-operator",
+"repository": "chenyuxiaojin/video-agent-skills",
+"repository_url": "https://github.com/chenyuxiaojin/video-agent-skills",
+"skill_url": "https://github.com/chenyuxiaojin/video-agent-skills/tree/main/video-agent-operator",
+"category": "Video, Audio & Visual",
+"description": "Menjalankan langkah operasional dalam pipeline produksi video.",
+"rating": 4.5
+},
+{
+"name": "video-agent-researcher",
+"repository": "chenyuxiaojin/video-agent-skills",
+"repository_url": "https://github.com/chenyuxiaojin/video-agent-skills",
+"skill_url": "https://github.com/chenyuxiaojin/video-agent-skills/tree/main/video-agent-researcher",
+"category": "Video, Audio & Visual",
+"description": "Melakukan riset topik, referensi, dan bahan video.",
+"rating": 4.5
+},
+{
+"name": "video-agent-writer",
+"repository": "chenyuxiaojin/video-agent-skills",
+"repository_url": "https://github.com/chenyuxiaojin/video-agent-skills",
+"skill_url": "https://github.com/chenyuxiaojin/video-agent-skills/tree/main/video-agent-writer",
+"category": "Video, Audio & Visual",
+"description": "Menulis naskah video sesuai tujuan dan audiens.",
+"rating": 4.5
+},
+{
+"name": "video-agent-storyboarder",
+"repository": "chenyuxiaojin/video-agent-skills",
+"repository_url": "https://github.com/chenyuxiaojin/video-agent-skills",
+"skill_url": "https://github.com/chenyuxiaojin/video-agent-skills/tree/main/video-agent-storyboarder",
+"category": "Video, Audio & Visual",
+"description": "Mengubah naskah menjadi storyboard dan arahan visual.",
+"rating": 4.5
+},
+{
+"name": "video-agent-voice",
+"repository": "chenyuxiaojin/video-agent-skills",
+"repository_url": "https://github.com/chenyuxiaojin/video-agent-skills",
+"skill_url": "https://github.com/chenyuxiaojin/video-agent-skills/tree/main/video-agent-voice",
+"category": "Video, Audio & Visual",
+"description": "Menyiapkan arahan voice-over dan opsi suara.",
+"rating": 4.5
+},
+{
+"name": "video-agent-visual",
+"repository": "chenyuxiaojin/video-agent-skills",
+"repository_url": "https://github.com/chenyuxiaojin/video-agent-skills",
+"skill_url": "https://github.com/chenyuxiaojin/video-agent-skills/tree/main/video-agent-visual",
+"category": "Video, Audio & Visual",
+"description": "Menyiapkan aset visual dan arahan gambar.",
+"rating": 4.5
+},
+{
+"name": "video-agent-editor",
+"repository": "chenyuxiaojin/video-agent-skills",
+"repository_url": "https://github.com/chenyuxiaojin/video-agent-skills",
+"skill_url": "https://github.com/chenyuxiaojin/video-agent-skills/tree/main/video-agent-editor",
+"category": "Video, Audio & Visual",
+"description": "Menyusun proses editing dan struktur video.",
+"rating": 4.5
+},
+{
+"name": "video-agent-jianying-editor",
+"repository": "chenyuxiaojin/video-agent-skills",
+"repository_url": "https://github.com/chenyuxiaojin/video-agent-skills",
+"skill_url": "https://github.com/chenyuxiaojin/video-agent-skills/tree/main/video-agent-jianying-editor",
+"category": "Video, Audio & Visual",
+"description": "Mendukung workflow editing menggunakan Jianying/CapCut versi China.",
+"rating": 4.5
+},
+{
+"name": "video-agent-publisher",
+"repository": "chenyuxiaojin/video-agent-skills",
+"repository_url": "https://github.com/chenyuxiaojin/video-agent-skills",
+"skill_url": "https://github.com/chenyuxiaojin/video-agent-skills/tree/main/video-agent-publisher",
+"category": "Video, Audio & Visual",
+"description": "Menyiapkan metadata dan proses publikasi video.",
+"rating": 4.5
+},
+{
+"name": "live-sharing-writer",
+"repository": "chenyuxiaojin/video-agent-skills",
+"repository_url": "https://github.com/chenyuxiaojin/video-agent-skills",
+"skill_url": "https://github.com/chenyuxiaojin/video-agent-skills/tree/main/live-sharing-writer",
+"category": "Video, Audio & Visual",
+"description": "Menulis materi untuk live sharing atau presentasi langsung.",
+"rating": 4.5
+},
+{
+"name": "video-director",
+"repository": "salomonMuriel/media-production-skills",
+"repository_url": "https://github.com/salomonMuriel/media-production-skills",
+"skill_url": "https://github.com/salomonMuriel/media-production-skills/tree/main/skills/video-director",
+"category": "Video, Audio & Visual",
+"description": "Mengorkestrasi produksi video berbasis Remotion dan skill media lain.",
+"rating": 4.5
+},
+{
+"name": "scriptwriting",
+"repository": "salomonMuriel/media-production-skills",
+"repository_url": "https://github.com/salomonMuriel/media-production-skills",
+"skill_url": "https://github.com/salomonMuriel/media-production-skills/tree/main/skills/scriptwriting",
+"category": "Video, Audio & Visual",
+"description": "Menyusun naskah video dengan struktur, hook, dan alur yang kuat.",
+"rating": 4.5
+},
+{
+"name": "voice-direction",
+"repository": "salomonMuriel/media-production-skills",
+"repository_url": "https://github.com/salomonMuriel/media-production-skills",
+"skill_url": "https://github.com/salomonMuriel/media-production-skills/tree/main/skills/voice-direction",
+"category": "Video, Audio & Visual",
+"description": "Mengarahkan gaya, tempo, dan emosi voice-over.",
+"rating": 4.5
+},
+{
+"name": "image-generation",
+"repository": "salomonMuriel/media-production-skills",
+"repository_url": "https://github.com/salomonMuriel/media-production-skills",
+"skill_url": "https://github.com/salomonMuriel/media-production-skills/tree/main/skills/image-generation",
+"category": "Video, Audio & Visual",
+"description": "Membuat prompt dan alur kerja generasi gambar.",
+"rating": 4.5
+},
+{
+"name": "sound-design",
+"repository": "salomonMuriel/media-production-skills",
+"repository_url": "https://github.com/salomonMuriel/media-production-skills",
+"skill_url": "https://github.com/salomonMuriel/media-production-skills/tree/main/skills/sound-design",
+"category": "Video, Audio & Visual",
+"description": "Merancang soundscape, efek suara, dan mixing.",
+"rating": 4.5
+},
+{
+"name": "brainstorming",
+"repository": "obra/superpowers",
+"repository_url": "https://github.com/obra/superpowers",
+"skill_url": "https://github.com/obra/superpowers/tree/main/skills/brainstorming",
+"category": "Coding & Engineering",
+"description": "Mengeksplorasi solusi sebelum implementasi dengan proses brainstorming terstruktur.",
+"rating": 4.8
+},
+{
+"name": "diagnosing-superpowers",
+"repository": "obra/superpowers",
+"repository_url": "https://github.com/obra/superpowers",
+"skill_url": "https://github.com/obra/superpowers/tree/main/skills/diagnosing-superpowers",
+"category": "Coding & Engineering",
+"description": "Mendiagnosis masalah dan memilih pendekatan pemecahan yang tepat.",
+"rating": 4.5
+},
+{
+"name": "dispatching-parallel-agents",
+"repository": "obra/superpowers",
+"repository_url": "https://github.com/obra/superpowers",
+"skill_url": "https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents",
+"category": "Coding & Engineering",
+"description": "Membagi pekerjaan ke beberapa agen secara paralel.",
+"rating": 4.5
+},
+{
+"name": "executing-plans",
+"repository": "obra/superpowers",
+"repository_url": "https://github.com/obra/superpowers",
+"skill_url": "https://github.com/obra/superpowers/tree/main/skills/executing-plans",
+"category": "Coding & Engineering",
+"description": "Menjalankan rencana implementasi langkah demi langkah.",
+"rating": 4.5
+},
+{
+"name": "finishing-a-development-branch",
+"repository": "obra/superpowers",
+"repository_url": "https://github.com/obra/superpowers",
+"skill_url": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch",
+"category": "Coding & Engineering",
+"description": "Menyelesaikan branch dan menyiapkan integrasi perubahan.",
+"rating": 4.5
+},
+{
+"name": "receiving-code-review",
+"repository": "obra/superpowers",
+"repository_url": "https://github.com/obra/superpowers",
+"skill_url": "https://github.com/obra/superpowers/tree/main/skills/receiving-code-review",
+"category": "Coding & Engineering",
+"description": "Mengevaluasi dan menindaklanjuti masukan code review.",
+"rating": 4.5
+},
+{
+"name": "requesting-code-review",
+"repository": "obra/superpowers",
+"repository_url": "https://github.com/obra/superpowers",
+"skill_url": "https://github.com/obra/superpowers/tree/main/skills/requesting-code-review",
+"category": "Coding & Engineering",
+"description": "Menyiapkan permintaan code review yang efektif.",
+"rating": 4.5
+},
+{
+"name": "subagent-driven-development",
+"repository": "obra/superpowers",
+"repository_url": "https://github.com/obra/superpowers",
+"skill_url": "https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development",
+"category": "Coding & Engineering",
+"description": "Mendelegasikan unit kerja ke subagent dengan batasan jelas.",
+"rating": 4.5
+},
+{
+"name": "systematic-debugging",
+"repository": "obra/superpowers",
+"repository_url": "https://github.com/obra/superpowers",
+"skill_url": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging",
+"category": "Coding & Engineering",
+"description": "Melakukan debugging sistematis berbasis bukti.",
+"rating": 4.8
+},
+{
+"name": "test-driven-development",
+"repository": "obra/superpowers",
+"repository_url": "https://github.com/obra/superpowers",
+"skill_url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
+"category": "Coding & Engineering",
+"description": "Menerapkan TDD dengan siklus test-fail-pass-refactor.",
+"rating": 4.8
+},
+{
+"name": "using-git-worktrees",
+"repository": "obra/superpowers",
+"repository_url": "https://github.com/obra/superpowers",
+"skill_url": "https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees",
+"category": "Coding & Engineering",
+"description": "Mengelola beberapa pekerjaan Git secara terisolasi dengan worktree.",
+"rating": 4.5
+},
+{
+"name": "using-superpowers",
+"repository": "obra/superpowers",
+"repository_url": "https://github.com/obra/superpowers",
+"skill_url": "https://github.com/obra/superpowers/tree/main/skills/using-superpowers",
+"category": "Coding & Engineering",
+"description": "Memahami cara menemukan dan menggunakan skill Superpowers.",
+"rating": 4.5
+},
+{
+"name": "verification-before-completion",
+"repository": "obra/superpowers",
+"repository_url": "https://github.com/obra/superpowers",
+"skill_url": "https://github.com/obra/superpowers/tree/main/skills/verification-before-completion",
+"category": "Coding & Engineering",
+"description": "Memverifikasi hasil sebelum menyatakan pekerjaan selesai.",
+"rating": 4.8
+},
+{
+"name": "writing-plans",
+"repository": "obra/superpowers",
+"repository_url": "https://github.com/obra/superpowers",
+"skill_url": "https://github.com/obra/superpowers/tree/main/skills/writing-plans",
+"category": "Coding & Engineering",
+"description": "Membuat rencana implementasi yang terukur dan bisa dieksekusi.",
+"rating": 4.5
+},
+{
+"name": "writing-skills",
+"repository": "obra/superpowers",
+"repository_url": "https://github.com/obra/superpowers",
+"skill_url": "https://github.com/obra/superpowers/tree/main/skills/writing-skills",
+"category": "Coding & Engineering",
+"description": "Membuat dan memperbaiki definisi skill untuk agen.",
+"rating": 4.5
+},
+{
+"name": "ask-matt",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/ask-matt",
+"category": "Coding & Engineering",
+"description": "Meminta perspektif dan arahan praktis untuk masalah engineering.",
+"rating": 4.5
+},
+{
+"name": "grill-with-docs",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/grill-with-docs",
+"category": "Coding & Engineering",
+"description": "Menguji pemahaman dan keputusan dengan merujuk dokumentasi.",
+"rating": 4.5
+},
+{
+"name": "triage",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/triage",
+"category": "Coding & Engineering",
+"description": "Melakukan triase masalah dan menentukan prioritas penanganan.",
+"rating": 4.5
+},
+{
+"name": "improve-codebase-architecture",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/improve-codebase-architecture",
+"category": "Coding & Engineering",
+"description": "Mengevaluasi dan memperbaiki arsitektur codebase.",
+"rating": 4.5
+},
+{
+"name": "to-spec",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/to-spec",
+"category": "Coding & Engineering",
+"description": "Mengubah ide atau kebutuhan menjadi spesifikasi yang jelas.",
+"rating": 4.5
+},
+{
+"name": "to-tickets",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/to-tickets",
+"category": "Coding & Engineering",
+"description": "Memecah spesifikasi menjadi tiket kerja.",
+"rating": 4.5
+},
+{
+"name": "diagnosing-bugs",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/diagnosing-bugs",
+"category": "Coding & Engineering",
+"description": "Mendiagnosis bug dengan pendekatan terstruktur.",
+"rating": 4.5
+},
+{
+"name": "research",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/research",
+"category": "Coding & Engineering",
+"description": "Melakukan riset teknis sebelum memilih solusi.",
+"rating": 4.5
+},
+{
+"name": "tdd",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd",
+"category": "Coding & Engineering",
+"description": "Menerapkan test-driven development.",
+"rating": 4.5
+},
+{
+"name": "domain-modeling",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/domain-modeling",
+"category": "Coding & Engineering",
+"description": "Memodelkan domain dan konsep inti aplikasi.",
+"rating": 4.5
+},
+{
+"name": "codebase-design",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/codebase-design",
+"category": "Coding & Engineering",
+"description": "Merancang struktur dan batas modul codebase.",
+"rating": 4.5
+},
+{
+"name": "code-review",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review",
+"category": "Coding & Engineering",
+"description": "Meninjau kualitas dan risiko perubahan kode.",
+"rating": 4.5
+},
+{
+"name": "pr",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/pr",
+"category": "Coding & Engineering",
+"description": "Membantu menyiapkan pull request yang jelas.",
+"rating": 4.5
+},
+{
+"name": "wizard",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/wizard",
+"category": "Coding & Engineering",
+"description": "Memandu workflow engineering melalui langkah interaktif.",
+"rating": 4.5
+},
+{
+"name": "handoff",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff",
+"category": "Coding & Engineering",
+"description": "Menyusun handoff pekerjaan agar konteks tidak hilang.",
+"rating": 4.5
+},
+{
+"name": "teach",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/productivity/teach",
+"category": "Coding & Engineering",
+"description": "Menjelaskan konsep teknis dengan pendekatan pengajaran.",
+"rating": 4.5
+},
+{
+"name": "to-questionnaire",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/productivity/to-questionnaire",
+"category": "Coding & Engineering",
+"description": "Mengubah kebutuhan menjadi kuesioner terstruktur.",
+"rating": 4.5
+},
+{
+"name": "wait-what",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/productivity/wait-what",
+"category": "Coding & Engineering",
+"description": "Mengklarifikasi asumsi dan kebingungan sebelum melanjutkan.",
+"rating": 4.5
+},
+{
+"name": "grilling",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling",
+"category": "Coding & Engineering",
+"description": "Melakukan sesi tanya-jawab intensif untuk memperjelas ide.",
+"rating": 4.5
+},
+{
+"name": "writing-for-agents",
+"repository": "mattpocock/skills",
+"repository_url": "https://github.com/mattpocock/skills",
+"skill_url": "https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-for-agents",
+"category": "Coding & Engineering",
+"description": "Menulis instruksi dan dokumentasi yang mudah dipakai agen.",
+"rating": 4.5
+},
+{
+"name": "frontend-design",
+"repository": "anthropics/skills",
+"repository_url": "https://github.com/anthropics/skills",
+"skill_url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+"category": "Web Development",
+"description": "Panduan arah visual, tipografi, dan keputusan desain agar UI web tidak terasa generik.",
+"rating": 4.9
+},
+{
+"name": "webapp-testing",
+"repository": "anthropics/skills",
+"repository_url": "https://github.com/anthropics/skills",
+"skill_url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+"category": "Web Development",
+"description": "Menguji web app lokal dengan Playwright: cek fungsi, debug UI, screenshot, dan log browser.",
+"rating": 4.8
+},
+{
+"name": "web-artifacts-builder",
+"repository": "anthropics/skills",
+"repository_url": "https://github.com/anthropics/skills",
+"skill_url": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+"category": "Web Development",
+"description": "Membangun artifact HTML kompleks di claude.ai dengan React, Tailwind, dan shadcn/ui.",
+"rating": 4.5
+},
+{
+"name": "vercel-react-best-practices",
+"repository": "vercel-labs/agent-skills",
+"repository_url": "https://github.com/vercel-labs/agent-skills",
+"skill_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
+"category": "Web Development",
+"description": "Panduan performa React dan Next.js dari tim engineering Vercel.",
+"rating": 4.8
+},
+{
+"name": "web-design-guidelines",
+"repository": "vercel-labs/agent-skills",
+"repository_url": "https://github.com/vercel-labs/agent-skills",
+"skill_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+"category": "Web Development",
+"description": "Meninjau kode UI terhadap Web Interface Guidelines, termasuk aksesibilitas dan UX.",
+"rating": 4.8
+},
+{
+"name": "vercel-composition-patterns",
+"repository": "vercel-labs/agent-skills",
+"repository_url": "https://github.com/vercel-labs/agent-skills",
+"skill_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns",
+"category": "Web Development",
+"description": "Pola komposisi komponen React yang tetap rapi saat aplikasi membesar.",
+"rating": 4.6
+},
+{
+"name": "deploy-to-vercel",
+"repository": "vercel-labs/agent-skills",
+"repository_url": "https://github.com/vercel-labs/agent-skills",
+"skill_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel",
+"category": "Web Development",
+"description": "Men-deploy aplikasi dan website ke Vercel, termasuk preview deployment.",
+"rating": 4.5
+},
+{
+"name": "vercel-react-view-transitions",
+"repository": "vercel-labs/agent-skills",
+"repository_url": "https://github.com/vercel-labs/agent-skills",
+"skill_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-view-transitions",
+"category": "Web Development",
+"description": "Membuat animasi perpindahan halaman yang halus dengan View Transition API di React.",
+"rating": 4.5
+},
+{
+"name": "pdf",
+"repository": "anthropics/skills",
+"repository_url": "https://github.com/anthropics/skills",
+"skill_url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+"category": "Documents & Data",
+"description": "Membaca, mengekstrak teks dan tabel, menggabung, memisah, dan membuat file PDF.",
+"rating": 4.9
+},
+{
+"name": "docx",
+"repository": "anthropics/skills",
+"repository_url": "https://github.com/anthropics/skills",
+"skill_url": "https://github.com/anthropics/skills/tree/main/skills/docx",
+"category": "Documents & Data",
+"description": "Membuat, membaca, dan mengedit dokumen Word beserta templatenya.",
+"rating": 4.9
+},
+{
+"name": "xlsx",
+"repository": "anthropics/skills",
+"repository_url": "https://github.com/anthropics/skills",
+"skill_url": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+"category": "Documents & Data",
+"description": "Membuka, membersihkan, menghitung, dan membuat spreadsheet Excel atau CSV.",
+"rating": 4.9
+},
+{
+"name": "pptx",
+"repository": "anthropics/skills",
+"repository_url": "https://github.com/anthropics/skills",
+"skill_url": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+"category": "Documents & Data",
+"description": "Membuat, membaca, dan mengedit presentasi PowerPoint.",
+"rating": 4.8
+},
+{
+"name": "doc-coauthoring",
+"repository": "anthropics/skills",
+"repository_url": "https://github.com/anthropics/skills",
+"skill_url": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
+"category": "Documents & Data",
+"description": "Alur terstruktur untuk menulis bersama dokumentasi, proposal, dan spesifikasi.",
+"rating": 4.6
+},
+{
+"name": "markitdown",
+"repository": "K-Dense-AI/scientific-agent-skills",
+"repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+"skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/markitdown",
+"category": "Documents & Data",
+"description": "Mengonversi berbagai format dokumen menjadi Markdown agar mudah dianalisis agen.",
+"rating": 4.7
+},
+{
+"name": "statistical-analysis",
+"repository": "K-Dense-AI/scientific-agent-skills",
+"repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+"skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/statistical-analysis",
+"category": "Documents & Data",
+"description": "Memandu analisis statistik: pemilihan uji, pemeriksaan asumsi, dan pelaporan hasil.",
+"rating": 4.6
+},
+{
+"name": "deep-research",
+"repository": "199-biotechnologies/claude-deep-research-skill",
+"repository_url": "https://github.com/199-biotechnologies/claude-deep-research-skill",
+"skill_url": "https://github.com/199-biotechnologies/claude-deep-research-skill",
+"category": "Thinking & Research",
+"description": "Riset multi-sumber dengan pelacakan sitasi, penyimpanan bukti, dan laporan terstruktur.",
+"rating": 4.7
+},
+{
+"name": "literature-review",
+"repository": "K-Dense-AI/scientific-agent-skills",
+"repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+"skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/literature-review",
+"category": "Thinking & Research",
+"description": "Menyusun tinjauan pustaka akademik secara sistematis dari berbagai basis data.",
+"rating": 4.7
+},
+{
+"name": "citation-management",
+"repository": "K-Dense-AI/scientific-agent-skills",
+"repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+"skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/citation-management",
+"category": "Thinking & Research",
+"description": "Mencari paper, memvalidasi sitasi, dan membuat entri BibTeX yang akurat.",
+"rating": 4.7
+},
+{
+"name": "scientific-writing",
+"repository": "K-Dense-AI/scientific-agent-skills",
+"repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+"skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scientific-writing",
+"category": "Thinking & Research",
+"description": "Membantu menulis naskah ilmiah dengan struktur dan sitasi yang benar.",
+"rating": 4.5
+},
+{
+"name": "market-research-reports",
+"repository": "K-Dense-AI/scientific-agent-skills",
+"repository_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+"skill_url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/market-research-reports",
+"category": "Thinking & Research",
+"description": "Menyusun laporan riset pasar yang komprehensif dan berbasis data.",
+"rating": 4.5
+},
+{
+"name": "threejs-game-director",
+"repository": "majidmanzarpour/threejs-game-skills",
+"repository_url": "https://github.com/majidmanzarpour/threejs-game-skills",
+"skill_url": "https://github.com/majidmanzarpour/threejs-game-skills/tree/main/skills/threejs-game-director",
+"category": "Game Development",
+"description": "Titik masuk pembuatan game browser Three.js; mengarahkan kerja ke skill gameplay, grafis, UI, dan rilis.",
+"rating": 4.8
+},
+{
+"name": "threejs-gameplay-systems",
+"repository": "majidmanzarpour/threejs-game-skills",
+"repository_url": "https://github.com/majidmanzarpour/threejs-game-skills",
+"skill_url": "https://github.com/majidmanzarpour/threejs-game-skills/tree/main/skills/threejs-gameplay-systems",
+"category": "Game Development",
+"description": "Scaffold dan sistem game: core loop, level, input, kamera, kolisi, fisika, dan skor.",
+"rating": 4.7
+},
+{
+"name": "threejs-aaa-graphics-builder",
+"repository": "majidmanzarpour/threejs-game-skills",
+"repository_url": "https://github.com/majidmanzarpour/threejs-game-skills",
+"skill_url": "https://github.com/majidmanzarpour/threejs-game-skills/tree/main/skills/threejs-aaa-graphics-builder",
+"category": "Game Development",
+"description": "Meningkatkan visual game Three.js: material, shader, VFX, dan pencahayaan.",
+"rating": 4.6
+},
+{
+"name": "threejs-game-ui-designer",
+"repository": "majidmanzarpour/threejs-game-skills",
+"repository_url": "https://github.com/majidmanzarpour/threejs-game-skills",
+"skill_url": "https://github.com/majidmanzarpour/threejs-game-skills/tree/main/skills/threejs-game-ui-designer",
+"category": "Game Development",
+"description": "Mendesain HUD, menu, layar menang/kalah, dan kontrol sentuh untuk game.",
+"rating": 4.6
+},
+{
+"name": "threejs-qa-release",
+"repository": "majidmanzarpour/threejs-game-skills",
+"repository_url": "https://github.com/majidmanzarpour/threejs-game-skills",
+"skill_url": "https://github.com/majidmanzarpour/threejs-game-skills/tree/main/skills/threejs-qa-release",
+"category": "Game Development",
+"description": "Playtest, cek mobile, build produksi, dan rilis game ke static hosting.",
+"rating": 4.6
+},
+{
+"name": "threejs-3d-generator",
+"repository": "majidmanzarpour/threejs-game-skills",
+"repository_url": "https://github.com/majidmanzarpour/threejs-game-skills",
+"skill_url": "https://github.com/majidmanzarpour/threejs-game-skills/tree/main/skills/threejs-3d-generator",
+"category": "Game Development",
+"description": "Membuat aset 3D, tekstur, dan rigging untuk game. Memerlukan API Tripo.",
+"rating": 4.4
+},
+{
+"name": "threejs-audio-generator",
+"repository": "majidmanzarpour/threejs-game-skills",
+"repository_url": "https://github.com/majidmanzarpour/threejs-game-skills",
+"skill_url": "https://github.com/majidmanzarpour/threejs-game-skills/tree/main/skills/threejs-audio-generator",
+"category": "Game Development",
+"description": "Membuat efek suara dan musik untuk game. Memerlukan API ElevenLabs.",
+"rating": 4.4
+},
+{
+"name": "phaser",
+"repository": "PlayableIntelligence/game-creator",
+"repository_url": "https://github.com/PlayableIntelligence/game-creator",
+"skill_url": "https://github.com/PlayableIntelligence/game-creator/tree/main/skills/phaser",
+"category": "Game Development",
+"description": "Membuat game browser 2D dengan Phaser 3 dan arsitektur berbasis scene.",
+"rating": 4.5
+},
+{
+"name": "threejs-fundamentals",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-fundamentals",
+"category": "3D & Motion",
+"description": "Dasar Three.js: scene, kamera, renderer, animation loop, dan transformasi.",
+"rating": 4.8
+},
+{
+"name": "threejs-animation",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-animation",
+"category": "3D & Motion",
+"description": "Animasi keyframe, skeletal, morph target, dan pencampuran klip di Three.js.",
+"rating": 4.7
+},
+{
+"name": "threejs-shaders",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-shaders",
+"category": "3D & Motion",
+"description": "Menulis shader GLSL kustom dan node material TSL untuk efek visual.",
+"rating": 4.6
+},
+{
+"name": "threejs-postprocessing",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-postprocessing",
+"category": "3D & Motion",
+"description": "Efek pascaproses: bloom, depth of field, ambient occlusion, dan color grading.",
+"rating": 4.6
+},
+{
+"name": "threejs-react-three-fiber",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-react-three-fiber",
+"category": "3D & Motion",
+"description": "Membangun scene 3D dari React dengan React Three Fiber dan drei.",
+"rating": 4.6
+},
+{
+"name": "threejs-performance",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-performance",
+"category": "3D & Motion",
+"description": "Mengukur dan mengoptimalkan performa Three.js: draw call, instancing, dan LOD.",
+"rating": 4.6
+},
+{
+"name": "remotion-best-practices",
+"repository": "remotion-dev/skills",
+"repository_url": "https://github.com/remotion-dev/skills",
+"skill_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-best-practices",
+"category": "3D & Motion",
+"description": "Skill resmi Remotion untuk membuat video dengan React. Cek lisensi Remotion untuk penggunaan perusahaan.",
+"rating": 4.9
+},
+{
+"name": "remotion-create",
+"repository": "remotion-dev/skills",
+"repository_url": "https://github.com/remotion-dev/skills",
+"skill_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-create",
+"category": "3D & Motion",
+"description": "Membuat proyek video Remotion baru.",
+"rating": 4.7
+},
+{
+"name": "remotion-render",
+"repository": "remotion-dev/skills",
+"repository_url": "https://github.com/remotion-dev/skills",
+"skill_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-render",
+"category": "3D & Motion",
+"description": "Mengekspor komposisi Remotion menjadi file video.",
+"rating": 4.7
+},
+{
+"name": "remotion-captions",
+"repository": "remotion-dev/skills",
+"repository_url": "https://github.com/remotion-dev/skills",
+"skill_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-captions",
+"category": "Video, Audio & Visual",
+"description": "Mentranskrip, menampilkan, dan menganimasikan teks pada video Remotion.",
+"rating": 4.6
+},
+{
+"name": "hyperframes",
+"repository": "heygen-com/hyperframes",
+"repository_url": "https://github.com/heygen-com/hyperframes",
+"skill_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes",
+"category": "3D & Motion",
+"description": "Membuat, mengedit, dan merender video dari HTML: film peluncuran, explainer, dan klip vertikal.",
+"rating": 4.8
+},
+{
+"name": "hyperframes-cli",
+"repository": "heygen-com/hyperframes",
+"repository_url": "https://github.com/heygen-com/hyperframes",
+"skill_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-cli",
+"category": "3D & Motion",
+"description": "Memakai CLI HyperFrames untuk scaffold, preview, edit timeline, dan render.",
+"rating": 4.6
+},
+{
+"name": "media-use",
+"repository": "heygen-com/hyperframes",
+"repository_url": "https://github.com/heygen-com/hyperframes",
+"skill_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/media-use",
+"category": "Video, Audio & Visual",
+"description": "Mengambil atau membuat musik, gambar, voiceover, dan transkrip untuk video, lewat HeyGen atau tool lokal.",
+"rating": 4.5
+},
+{
+"name": "using-blender",
+"repository": "ellmos-ai/skills",
+"repository_url": "https://github.com/ellmos-ai/skills",
+"skill_url": "https://github.com/ellmos-ai/skills/tree/master/skills/game-dev/using-blender",
+"category": "3D & Motion",
+"description": "Alur kerja Blender: file .blend/.fbx/.glb, otomasi bpy, dan render headless. Memerlukan Blender.",
+"rating": 4.3
+},
+{
+"name": "blender-web-pipeline",
+"repository": "freshtechbro/claudedesignskills",
+"repository_url": "https://github.com/freshtechbro/claudedesignskills",
+"skill_url": "https://github.com/freshtechbro/claudedesignskills/tree/main/.claude/skills/blender-web-pipeline",
+"category": "3D & Motion",
+"description": "Mengekspor model dan animasi Blender ke glTF serta mengoptimalkannya untuk web. Memerlukan Blender.",
+"rating": 4.3
+},
+{
+"name": "web3d-integration-patterns",
+"repository": "freshtechbro/claudedesignskills",
+"repository_url": "https://github.com/freshtechbro/claudedesignskills",
+"skill_url": "https://github.com/freshtechbro/claudedesignskills/tree/main/.claude/skills/web3d-integration-patterns",
+"category": "3D & Motion",
+"description": "Memadukan Three.js, GSAP ScrollTrigger, dan React Three Fiber untuk pengalaman web 3D.",
+"rating": 4.3
+},
+{
+"name": "gsap-scrolltrigger",
+"repository": "freshtechbro/claudedesignskills",
+"repository_url": "https://github.com/freshtechbro/claudedesignskills",
+"skill_url": "https://github.com/freshtechbro/claudedesignskills/tree/main/.claude/skills/gsap-scrolltrigger",
+"category": "3D & Motion",
+"description": "Membuat animasi web dan efek berbasis scroll dengan GSAP.",
+"rating": 4.4
+},
+{
+"name": "k12-lesson-plan-creation",
+"repository": "learning-commons-org/agent-skills",
+"repository_url": "https://github.com/learning-commons-org/agent-skills",
+"skill_url": "https://github.com/learning-commons-org/agent-skills/tree/main/skills/k12-lesson-plan-creation",
+"category": "Education",
+"description": "Membuat rencana pelajaran K-12 yang selaras dengan standar kurikulum (berfokus pada standar AS).",
+"rating": 4.6
+},
+{
+"name": "k12-lesson-differentiation",
+"repository": "learning-commons-org/agent-skills",
+"repository_url": "https://github.com/learning-commons-org/agent-skills",
+"skill_url": "https://github.com/learning-commons-org/agent-skills/tree/main/skills/k12-lesson-differentiation",
+"category": "Education",
+"description": "Menyesuaikan materi pelajaran untuk kebutuhan siswa yang beragam.",
+"rating": 4.5
+},
+{
+"name": "k12-check-for-understanding",
+"repository": "learning-commons-org/agent-skills",
+"repository_url": "https://github.com/learning-commons-org/agent-skills",
+"skill_url": "https://github.com/learning-commons-org/agent-skills/tree/main/skills/k12-check-for-understanding",
+"category": "Education",
+"description": "Membuat pengecekan pemahaman siswa untuk sebuah pelajaran.",
+"rating": 4.5
+},
+{
+"name": "backwards-design-unit-planner",
+"repository": "GarethManning/education-agent-skills",
+"repository_url": "https://github.com/GarethManning/education-agent-skills",
+"skill_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/backwards-design-unit-planner",
+"category": "Education",
+"description": "Merancang unit belajar dengan backward design, mulai dari tujuan akhir.",
+"rating": 4.5
+},
+{
+"name": "criterion-referenced-rubric-generator",
+"repository": "GarethManning/education-agent-skills",
+"repository_url": "https://github.com/GarethManning/education-agent-skills",
+"skill_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/criterion-referenced-rubric-generator",
+"category": "Education",
+"description": "Membuat rubrik penilaian berbasis kriteria.",
+"rating": 4.5
+},
+{
+"name": "learning-progression-builder",
+"repository": "GarethManning/education-agent-skills",
+"repository_url": "https://github.com/GarethManning/education-agent-skills",
+"skill_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/learning-progression-builder",
+"category": "Education",
+"description": "Menyusun tahapan perkembangan belajar untuk suatu kompetensi.",
+"rating": 4.4
+},
+{
+"name": "codebase-to-course",
+"repository": "zarazhangrui/codebase-to-course",
+"repository_url": "https://github.com/zarazhangrui/codebase-to-course",
+"skill_url": "https://github.com/zarazhangrui/codebase-to-course",
+"category": "Education",
+"description": "Mengubah codebase menjadi kursus HTML interaktif untuk pemula non-teknis.",
+"rating": 4.5
+},
+{
+"name": "frontend-slides",
+"repository": "zarazhangrui/frontend-slides",
+"repository_url": "https://github.com/zarazhangrui/frontend-slides",
+"skill_url": "https://github.com/zarazhangrui/frontend-slides",
+"category": "Documents & Data",
+"description": "Membuat presentasi HTML kaya animasi atau mengonversi file PowerPoint ke web.",
+"rating": 4.7
+},
+{
+"name": "canvas-design",
+"repository": "anthropics/skills",
+"repository_url": "https://github.com/anthropics/skills",
+"skill_url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+"category": "Design & UI",
+"description": "Membuat poster dan karya visual statis berformat PNG atau PDF.",
+"rating": 4.6
+},
+{
+"name": "theme-factory",
+"repository": "anthropics/skills",
+"repository_url": "https://github.com/anthropics/skills",
+"skill_url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+"category": "Design & UI",
+"description": "Menerapkan tema warna dan font ke slide, dokumen, laporan, dan landing page.",
+"rating": 4.5
+},
+{
+"name": "algorithmic-art",
+"repository": "anthropics/skills",
+"repository_url": "https://github.com/anthropics/skills",
+"skill_url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+"category": "Design & UI",
+"description": "Membuat seni generatif dengan p5.js, seperti flow field dan sistem partikel.",
+"rating": 4.4
+},
+{
+"name": "antislop",
+"repository": "miqdadbadjuber/anti-slop",
+"repository_url": "https://github.com/miqdadbadjuber/anti-slop",
+"skill_url": "https://github.com/miqdadbadjuber/anti-slop/tree/main/skills/antislop",
+"category": "Coding & Engineering",
+"description": "Filter inti Anti Slop: aturan agar AI coding agent tidak menghasilkan UI, teks, dan kode generik khas AI. Dimuat selalu sebagai dasar skill antislop lainnya.",
+"rating": 4.7
+},
+{
+"name": "antislop-ui",
+"repository": "miqdadbadjuber/anti-slop",
+"repository_url": "https://github.com/miqdadbadjuber/anti-slop",
+"skill_url": "https://github.com/miqdadbadjuber/anti-slop/tree/main/skills/antislop-ui",
+"category": "Design & UI",
+"description": "Aturan antislop untuk antarmuka: warna, tata letak, komponen, motion, dan performa halaman saat membuat atau mengubah UI. Dimuat bersama skill inti antislop.",
+"rating": 4.7
+},
+{
+"name": "antislop-copywriting",
+"repository": "miqdadbadjuber/anti-slop",
+"repository_url": "https://github.com/miqdadbadjuber/anti-slop",
+"skill_url": "https://github.com/miqdadbadjuber/anti-slop/tree/main/skills/antislop-copywriting",
+"category": "Writing & Communication",
+"description": "Aturan antislop untuk teks: judul, nada, CTA, statistik palsu, dan pola tulisan khas AI saat menulis atau menyunting konten. Dimuat bersama skill inti antislop.",
+"rating": 4.5
+},
+{
+"name": "antislop-human",
+"repository": "miqdadbadjuber/anti-slop",
+"repository_url": "https://github.com/miqdadbadjuber/anti-slop",
+"skill_url": "https://github.com/miqdadbadjuber/anti-slop/tree/main/skills/antislop-human",
+"category": "Design & UI",
+"description": "Aturan antislop untuk aksesibilitas: kontras, keyboard, fokus, state, dan petunjuk interaksi. Termasuk pemeriksa kontras berbasis skrip Python.",
+"rating": 4.5
+},
+{
+"name": "antislop-layoutmobile",
+"repository": "miqdadbadjuber/anti-slop",
+"repository_url": "https://github.com/miqdadbadjuber/anti-slop",
+"skill_url": "https://github.com/miqdadbadjuber/anti-slop/tree/main/skills/antislop-layoutmobile",
+"category": "Web Development",
+"description": "Aturan antislop untuk layout responsif dari ponsel ke desktop: breakpoint, grid, overflow, dan area sentuh. Dimuat bersama skill inti antislop.",
+"rating": 4.5
+},
+{
+"name": "antislop-code",
+"repository": "miqdadbadjuber/anti-slop",
+"repository_url": "https://github.com/miqdadbadjuber/anti-slop",
+"skill_url": "https://github.com/miqdadbadjuber/anti-slop/tree/main/skills/antislop-code",
+"category": "Coding & Engineering",
+"description": "Merapikan komentar kode: membuang komentar generik khas AI, mempertahankan yang berguna, tanpa mengubah kodenya.",
+"rating": 4.3
+},
+{
+"name": "hyperframes-registry",
+"repository": "heygen-com/hyperframes",
+"repository_url": "https://github.com/heygen-com/hyperframes",
+"skill_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-registry",
+"category": "3D & Motion",
+"description": "Sekitar 450 blok HyperFrames siap pakai: transisi, overlay, judul, kinetic type, caption, chart, peta, 3D, dan gerak kamera.",
+"rating": 4.7
+},
+{
+"name": "remotion-to-hyperframes",
+"repository": "heygen-com/hyperframes",
+"repository_url": "https://github.com/heygen-com/hyperframes",
+"skill_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/remotion-to-hyperframes",
+"category": "3D & Motion",
+"description": "Memindahkan video dari Remotion, Motion Canvas, Lottie, Three.js, p5.js, atau animasi HTML/CSS ke HyperFrames dan mencocokkannya per frame.",
+"rating": 4.4
+},
+{
+"name": "reverse-any-video",
+"repository": "heygen-com/hyperframes",
+"repository_url": "https://github.com/heygen-com/hyperframes",
+"skill_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/reverse-any-video",
+"category": "Video, Audio & Visual",
+"description": "Membangun ulang file video (motion graphics, talking head, live action, video AI) menjadi project HyperFrames yang bisa diedit.",
+"rating": 4.5
+},
+{
+"name": "style-sampling",
+"repository": "heygen-com/hyperframes",
+"repository_url": "https://github.com/heygen-com/hyperframes",
+"skill_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/style-sampling",
+"category": "Video, Audio & Visual",
+"description": "Membuat episode baru dengan gaya video yang sudah terbukti: collage explainer, finance explainer, science explainer, 3D brand explainer.",
+"rating": 4.4
+},
+{
+"name": "slideshow",
+"repository": "heygen-com/hyperframes",
+"repository_url": "https://github.com/heygen-com/hyperframes",
+"skill_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/slideshow",
+"category": "Design & UI",
+"description": "Membuat slideshow HyperFrames untuk presentasi langsung: fragment reveal, hotspot bercabang, dan presenter mode dengan catatan.",
+"rating": 4.3
+},
+{
+"name": "remotion-markup",
+"repository": "remotion-dev/skills",
+"repository_url": "https://github.com/remotion-dev/skills",
+"skill_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-markup",
+"category": "3D & Motion",
+"description": "Praktik terbaik konten, animasi, dan efek pada komposisi Remotion.",
+"rating": 4.6
+},
+{
+"name": "remotion-studio",
+"repository": "remotion-dev/skills",
+"repository_url": "https://github.com/remotion-dev/skills",
+"skill_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-studio",
+"category": "3D & Motion",
+"description": "Menjalankan Remotion Studio untuk preview video.",
+"rating": 4.3
+},
+{
+"name": "remotion-multimedia",
+"repository": "remotion-dev/skills",
+"repository_url": "https://github.com/remotion-dev/skills",
+"skill_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-multimedia",
+"category": "3D & Motion",
+"description": "Memproses media (video, audio, gambar) di Remotion lewat Mediabunny.",
+"rating": 4.3
+},
+{
+"name": "remotion-maps",
+"repository": "remotion-dev/skills",
+"repository_url": "https://github.com/remotion-dev/skills",
+"skill_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-maps",
+"category": "3D & Motion",
+"description": "Membuat animasi peta di Remotion.",
+"rating": 4.2
+},
+{
+"name": "remotion-interactivity",
+"repository": "remotion-dev/skills",
+"repository_url": "https://github.com/remotion-dev/skills",
+"skill_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-interactivity",
+"category": "3D & Motion",
+"description": "Menyusun markup Remotion agar bisa interaktif.",
+"rating": 4.1
+},
+{
+"name": "remotion-docs",
+"repository": "remotion-dev/skills",
+"repository_url": "https://github.com/remotion-dev/skills",
+"skill_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-docs",
+"category": "3D & Motion",
+"description": "Mencari dokumentasi Remotion saat menulis kode video.",
+"rating": 4.2
+},
+{
+"name": "cartoon-3d-short",
+"repository": "mromidev/claude-animated-shorts",
+"repository_url": "https://github.com/mromidev/claude-animated-shorts",
+"skill_url": "https://github.com/mromidev/claude-animated-shorts",
+"category": "3D & Motion",
+"description": "Claude Animated Shorts: video cerita vertikal 55–70 detik bergaya karakter kartun 2D di dunia 3D, dengan narasi, SFX, dan musik. Dirender dengan three.js di Remotion.",
+"rating": 4.6
+},
+{
+"name": "cinematic-director",
+"repository": "wuwangzhang1216/DirectorSKILL",
+"repository_url": "https://github.com/wuwangzhang1216/DirectorSKILL",
+"skill_url": "https://github.com/wuwangzhang1216/DirectorSKILL",
+"category": "Video, Audio & Visual",
+"description": "Cinematic Director: mengubah naskah, prosa, atau keyframe menjadi shot list, prompt keyframe & video, dengan 10 gaya sutradara (Spielberg, Kubrick, Wong Kar-wai, Nolan, …).",
+"rating": 4.5
+},
+{
+"name": "short-drama",
+"repository": "zenstory-ai/drama-skills",
+"repository_url": "https://github.com/zenstory-ai/drama-skills",
+"skill_url": "https://github.com/zenstory-ai/drama-skills/tree/main/skills/short-drama",
+"category": "Video, Audio & Visual",
+"description": "Drama Skills (bahasa Mandarin): memulai atau melanjutkan project short drama/motion comic, router antar tahap, dan dashboard lokal. Memerlukan Python 3.9+.",
+"rating": 4.5
+},
+{
+"name": "short-drama-novel-analyze",
+"repository": "zenstory-ai/drama-skills",
+"repository_url": "https://github.com/zenstory-ai/drama-skills",
+"skill_url": "https://github.com/zenstory-ai/drama-skills/tree/main/skills/short-drama-novel-analyze",
+"category": "Video, Audio & Visual",
+"description": "Drama Skills: membedah novel atau web novel menjadi indeks bab, unit cerita, tokoh, dan kandidat episode untuk diadaptasi.",
+"rating": 4.2
+},
+{
+"name": "short-drama-develop",
+"repository": "zenstory-ai/drama-skills",
+"repository_url": "https://github.com/zenstory-ai/drama-skills",
+"skill_url": "https://github.com/zenstory-ai/drama-skills/tree/main/skills/short-drama-develop",
+"category": "Video, Audio & Visual",
+"description": "Drama Skills: mengembangkan ide atau novel menjadi rencana adaptasi, director's statement, story engine, dan peta episode.",
+"rating": 4.3
+},
+{
+"name": "short-drama-write",
+"repository": "zenstory-ai/drama-skills",
+"repository_url": "https://github.com/zenstory-ai/drama-skills",
+"skill_url": "https://github.com/zenstory-ai/drama-skills/tree/main/skills/short-drama-write",
+"category": "Writing & Communication",
+"description": "Drama Skills: menulis atau merevisi naskah satu episode short drama/motion comic yang siap diproduksi.",
+"rating": 4.3
+},
+{
+"name": "short-drama-assets",
+"repository": "zenstory-ai/drama-skills",
+"repository_url": "https://github.com/zenstory-ai/drama-skills",
+"skill_url": "https://github.com/zenstory-ai/drama-skills/tree/main/skills/short-drama-assets",
+"category": "Video, Audio & Visual",
+"description": "Drama Skills: memecah naskah menjadi desain karakter, kostum, lokasi, properti, dan kontinuitas antaradegan.",
+"rating": 4.2
+},
+{
+"name": "short-drama-image-prompts",
+"repository": "zenstory-ai/drama-skills",
+"repository_url": "https://github.com/zenstory-ai/drama-skills",
+"skill_url": "https://github.com/zenstory-ai/drama-skills/tree/main/skills/short-drama-image-prompts",
+"category": "Video, Audio & Visual",
+"description": "Drama Skills: prompt gambar untuk character sheet tiga sisi, referensi, scene board, properti, dan style frame.",
+"rating": 4.3
+},
+{
+"name": "short-drama-storyboard",
+"repository": "zenstory-ai/drama-skills",
+"repository_url": "https://github.com/zenstory-ai/drama-skills",
+"skill_url": "https://github.com/zenstory-ai/drama-skills/tree/main/skills/short-drama-storyboard",
+"category": "Video, Audio & Visual",
+"description": "Drama Skills: menyusun storyboard dari naskah dengan tugas dramatik per shot, batas kontinuitas, dan prompt keyframe.",
+"rating": 4.4
+},
+{
+"name": "short-drama-video-prompts",
+"repository": "zenstory-ai/drama-skills",
+"repository_url": "https://github.com/zenstory-ai/drama-skills",
+"skill_url": "https://github.com/zenstory-ai/drama-skills/tree/main/skills/short-drama-video-prompts",
+"category": "Video, Audio & Visual",
+"description": "Drama Skills: mengubah storyboard dan keyframe menjadi prompt video (gerak, akting, kamera, lip sync, durasi) dan prompt musik.",
+"rating": 4.4
+},
+{
+"name": "short-drama-produce",
+"repository": "zenstory-ai/drama-skills",
+"repository_url": "https://github.com/zenstory-ai/drama-skills",
+"skill_url": "https://github.com/zenstory-ai/drama-skills/tree/main/skills/short-drama-produce",
+"category": "Video, Audio & Visual",
+"description": "Drama Skills: menjalankan produksi gambar, video, TTS, dan musik setelah dikonfirmasi. Memerlukan API key penyedia media (berbayar).",
+"rating": 4.1
+},
+{
+"name": "short-drama-edit",
+"repository": "zenstory-ai/drama-skills",
+"repository_url": "https://github.com/zenstory-ai/drama-skills",
+"skill_url": "https://github.com/zenstory-ai/drama-skills/tree/main/skills/short-drama-edit",
+"category": "Video, Audio & Visual",
+"description": "Drama Skills: menyunting shot menjadi video jadi: urutan, in/out point, suara, subtitle, loudness, dan spesifikasi ekspor.",
+"rating": 4.2
+},
+{
+"name": "short-drama-review",
+"repository": "zenstory-ai/drama-skills",
+"repository_url": "https://github.com/zenstory-ai/drama-skills",
+"skill_url": "https://github.com/zenstory-ai/drama-skills/tree/main/skills/short-drama-review",
+"category": "Video, Audio & Visual",
+"description": "Drama Skills: mereview naskah, aset, prompt, storyboard, dan media; hanya menulis temuan dan permintaan revisi.",
+"rating": 4.2
+},
+{
+"name": "short-drama-breakdown",
+"repository": "zenstory-ai/drama-skills",
+"repository_url": "https://github.com/zenstory-ai/drama-skills",
+"skill_url": "https://github.com/zenstory-ai/drama-skills/tree/main/skills/short-drama-breakdown",
+"category": "Video, Audio & Visual",
+"description": "Drama Skills: membedah drama acuan (durasi episode, panjang shot, kepadatan dialog, hook) dan membandingkannya dengan project sendiri.",
+"rating": 4.2
+},
+{
+"name": "seedance-storyboard",
+"repository": "elementsix/elementsix-skills",
+"repository_url": "https://github.com/elementsix/elementsix-skills",
+"skill_url": "https://github.com/elementsix/elementsix-skills/tree/main/skills/seedance-storyboard",
+"category": "Video, Audio & Visual",
+"description": "Seedance Storyboard (bahasa Mandarin): mengubah ide apa pun menjadi prompt storyboard profesional untuk Seedance 2.0 (Jimeng/CapCut AI).",
+"rating": 4.3
+},
+{
+"name": "pixelfx",
+"repository": "patch-gg/pixelfx",
+"repository_url": "https://github.com/patch-gg/pixelfx",
+"skill_url": "https://github.com/patch-gg/pixelfx/tree/main/skills/pixelfx",
+"category": "Game Development",
+"description": "PixelFX: 244 efek pixel art dalam kode (api, ledakan, air, petir, sihir, cuaca, transisi UI) dan sprite animation untuk game atau video.",
+"rating": 4.6
+},
+{
+"name": "shader-art-coding",
+"repository": "gokayfem/shader-skills",
+"repository_url": "https://github.com/gokayfem/shader-skills",
+"skill_url": "https://github.com/gokayfem/shader-skills/tree/main/skills/shader-art-coding",
+"category": "3D & Motion",
+"description": "Shader Skills: menulis dan men-debug fragment shader GLSL/Shadertoy: SDF raymarching, terrain, air, awan, noise, PBR. Termasuk pustaka fungsi, bundler, dan checker.",
+"rating": 4.5
+},
+{
+"name": "webgpu-threejs-tsl",
+"repository": "dgreenheck/webgpu-claude-skill",
+"repository_url": "https://github.com/dgreenheck/webgpu-claude-skill",
+"skill_url": "https://github.com/dgreenheck/webgpu-claude-skill/tree/main/skills/webgpu-threejs-tsl",
+"category": "3D & Motion",
+"description": "WebGPU Skill: aplikasi Three.js berbasis WebGPU dengan TSL: renderer, node material, compute shader, post-processing, dan WGSL.",
+"rating": 4.6
+},
+{
+"name": "webgpu",
+"repository": "cazala/webgpu-skill",
+"repository_url": "https://github.com/cazala/webgpu-skill",
+"skill_url": "https://github.com/cazala/webgpu-skill",
+"category": "3D & Motion",
+"description": "WebGPU tanpa framework: pipeline render & compute, WGSL, buffer dan bind group, simulasi partikel, serta debugging performa GPU.",
+"rating": 4.3
+},
+{
+"name": "comfyui-core",
+"repository": "artokun/comfyui-mcp",
+"repository_url": "https://github.com/artokun/comfyui-mcp",
+"skill_url": "https://github.com/artokun/comfyui-mcp/tree/main/plugin/skills/comfyui-core",
+"category": "Video, Audio & Visual",
+"description": "ComfyUI MCP: dasar format workflow, jenis node, pola pipeline, dan pemakaian tool MCP. Memerlukan ComfyUI dan server MCP comfyui-mcp.",
+"rating": 4.4
+},
+{
+"name": "director",
+"repository": "artokun/comfyui-mcp",
+"repository_url": "https://github.com/artokun/comfyui-mcp",
+"skill_url": "https://github.com/artokun/comfyui-mcp/tree/main/plugin/skills/director",
+"category": "Video, Audio & Visual",
+"description": "ComfyUI MCP: pipeline produksi penuh dari cerita ke adegan, start/end frame, klip video WAN, lalu digabung dengan ffmpeg. Memerlukan ComfyUI dan server MCP comfyui-mcp.",
+"rating": 4.4
+},
+{
+"name": "ltxv2-video",
+"repository": "artokun/comfyui-mcp",
+"repository_url": "https://github.com/artokun/comfyui-mcp",
+"skill_url": "https://github.com/artokun/comfyui-mcp/tree/main/plugin/skills/ltxv2-video",
+"category": "Video, Audio & Visual",
+"description": "ComfyUI MCP: workflow LTX-2 text/image-to-video dengan LoRA kamera, audio sinkron, dan upscale dua tahap. Memerlukan ComfyUI dan server MCP comfyui-mcp.",
+"rating": 4.3
+},
+{
+"name": "wan-t2v-video",
+"repository": "artokun/comfyui-mcp",
+"repository_url": "https://github.com/artokun/comfyui-mcp",
+"skill_url": "https://github.com/artokun/comfyui-mcp/tree/main/plugin/skills/wan-t2v-video",
+"category": "Video, Audio & Visual",
+"description": "ComfyUI MCP: workflow WAN 2.2 text-to-video (model hi-lo, lightning LoRA, VACE). Memerlukan ComfyUI dan server MCP comfyui-mcp.",
+"rating": 4.3
+},
+{
+"name": "video-extend",
+"repository": "artokun/comfyui-mcp",
+"repository_url": "https://github.com/artokun/comfyui-mcp",
+"skill_url": "https://github.com/artokun/comfyui-mcp/tree/main/plugin/skills/video-extend",
+"category": "Video, Audio & Visual",
+"description": "ComfyUI MCP: memperpanjang video secara temporal dengan Pusa 2.2 di atas WAN 2.2. Memerlukan ComfyUI dan server MCP comfyui-mcp.",
+"rating": 4.1
+},
+{
+"name": "video-upscale",
+"repository": "artokun/comfyui-mcp",
+"repository_url": "https://github.com/artokun/comfyui-mcp",
+"skill_url": "https://github.com/artokun/comfyui-mcp/tree/main/plugin/skills/video-upscale",
+"category": "Video, Audio & Visual",
+"description": "ComfyUI MCP: upscale dan restorasi video (ESRGAN per frame, SeedVR2, FlashVSR). Memerlukan ComfyUI dan server MCP comfyui-mcp.",
+"rating": 4.2
+},
+{
+"name": "prompt-engineering",
+"repository": "artokun/comfyui-mcp",
+"repository_url": "https://github.com/artokun/comfyui-mcp",
+"skill_url": "https://github.com/artokun/comfyui-mcp/tree/main/plugin/skills/prompt-engineering",
+"category": "Video, Audio & Visual",
+"description": "ComfyUI MCP: sintaks CLIP text encoding, bobot prompt, dan strategi prompt per model. Memerlukan ComfyUI dan server MCP comfyui-mcp.",
+"rating": 4.2
+},
+{
+"name": "text-to-speech",
+"repository": "elevenlabs/skills",
+"repository_url": "https://github.com/elevenlabs/skills",
+"skill_url": "https://github.com/elevenlabs/skills/tree/main/text-to-speech",
+"category": "Video, Audio & Visual",
+"description": "ElevenLabs Skills: mengubah teks menjadi suara untuk voiceover dalam 90+ bahasa. Memerlukan ELEVENLABS_API_KEY.",
+"rating": 4.6
+},
+{
+"name": "speech-to-text",
+"repository": "elevenlabs/skills",
+"repository_url": "https://github.com/elevenlabs/skills",
+"skill_url": "https://github.com/elevenlabs/skills/tree/main/speech-to-text",
+"category": "Video, Audio & Visual",
+"description": "ElevenLabs Skills: transkripsi audio/video dan pembuatan subtitle dengan Scribe v2. Memerlukan ELEVENLABS_API_KEY.",
+"rating": 4.5
+},
+{
+"name": "sound-effects",
+"repository": "elevenlabs/skills",
+"repository_url": "https://github.com/elevenlabs/skills",
+"skill_url": "https://github.com/elevenlabs/skills/tree/main/sound-effects",
+"category": "Video, Audio & Visual",
+"description": "ElevenLabs Skills: membuat efek suara dari teks (ambience, impact sinematik, suara UI), bisa looping dan diatur durasinya. Memerlukan ELEVENLABS_API_KEY.",
+"rating": 4.5
+},
+{
+"name": "music",
+"repository": "elevenlabs/skills",
+"repository_url": "https://github.com/elevenlabs/skills",
+"skill_url": "https://github.com/elevenlabs/skills/tree/main/music",
+"category": "Video, Audio & Visual",
+"description": "ElevenLabs Skills: membuat musik instrumental, lagu berlirik, musik latar, dan jingle lewat ElevenLabs Music API. Memerlukan ELEVENLABS_API_KEY.",
+"rating": 4.5
+},
+{
+"name": "dubbing",
+"repository": "elevenlabs/skills",
+"repository_url": "https://github.com/elevenlabs/skills",
+"skill_url": "https://github.com/elevenlabs/skills/tree/main/dubbing",
+"category": "Video, Audio & Visual",
+"description": "ElevenLabs Skills: dubbing audio/video ke bahasa lain dengan tetap memakai suara pembicara asli. Memerlukan ELEVENLABS_API_KEY.",
+"rating": 4.3
+},
+{
+"name": "voice-changer",
+"repository": "elevenlabs/skills",
+"repository_url": "https://github.com/elevenlabs/skills",
+"skill_url": "https://github.com/elevenlabs/skills/tree/main/voice-changer",
+"category": "Video, Audio & Visual",
+"description": "ElevenLabs Skills: mengganti suara di rekaman ke suara lain dengan emosi dan timing yang sama. Memerlukan ELEVENLABS_API_KEY.",
+"rating": 4.2
+},
+{
+"name": "voice-isolator",
+"repository": "elevenlabs/skills",
+"repository_url": "https://github.com/elevenlabs/skills",
+"skill_url": "https://github.com/elevenlabs/skills/tree/main/voice-isolator",
+"category": "Video, Audio & Visual",
+"description": "ElevenLabs Skills: menghapus noise dan memisahkan suara/vokal dari audio. Memerlukan ELEVENLABS_API_KEY.",
+"rating": 4.2
+},
+{
+"name": "setup-api-key",
+"repository": "elevenlabs/skills",
+"repository_url": "https://github.com/elevenlabs/skills",
+"skill_url": "https://github.com/elevenlabs/skills/tree/main/setup-api-key",
+"category": "Video, Audio & Visual",
+"description": "ElevenLabs Skills: memasang atau memperbaiki ELEVENLABS_API_KEY yang dipakai skill ElevenLabs lain.",
+"rating": 4
+},
+{
+"name": "suno-engineer",
+"repository": "bitwize-music-studio/claude-ai-music-skills",
+"repository_url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+"skill_url": "https://github.com/bitwize-music-studio/claude-ai-music-skills/tree/main/skills/suno-engineer",
+"category": "Video, Audio & Visual",
+"description": "AI Music Skills: menyusun prompt gaya Suno, memilih model dan pengaturan generasi lagu. Memerlukan akun Suno.",
+"rating": 4.4
+},
+{
+"name": "lyric-writer",
+"repository": "bitwize-music-studio/claude-ai-music-skills",
+"repository_url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+"skill_url": "https://github.com/bitwize-music-studio/claude-ai-music-skills/tree/main/skills/lyric-writer",
+"category": "Writing & Communication",
+"description": "AI Music Skills: menulis atau mereview lirik dengan prosodi, rima, dan pemeriksaan kualitas.",
+"rating": 4.4
+},
+{
+"name": "lyric-refiner",
+"repository": "bitwize-music-studio/claude-ai-music-skills",
+"repository_url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+"skill_url": "https://github.com/bitwize-music-studio/claude-ai-music-skills/tree/main/skills/lyric-refiner",
+"category": "Writing & Communication",
+"description": "AI Music Skills: memoles lirik dalam beberapa putaran agar lebih padat dan menyatu dalam satu album.",
+"rating": 4.1
+},
+{
+"name": "pronunciation-specialist",
+"repository": "bitwize-music-studio/claude-ai-music-skills",
+"repository_url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+"skill_url": "https://github.com/bitwize-music-studio/claude-ai-music-skills/tree/main/skills/pronunciation-specialist",
+"category": "Video, Audio & Visual",
+"description": "AI Music Skills: memindai lirik untuk kata yang berisiko salah diucapkan Suno (nama, istilah teknis, kata asing).",
+"rating": 4.1
+},
+{
+"name": "plagiarism-checker",
+"repository": "bitwize-music-studio/claude-ai-music-skills",
+"repository_url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+"skill_url": "https://github.com/bitwize-music-studio/claude-ai-music-skills/tree/main/skills/plagiarism-checker",
+"category": "Video, Audio & Visual",
+"description": "AI Music Skills: memeriksa lirik yang mungkin mirip lagu yang sudah ada sebelum rilis.",
+"rating": 4.1
+},
+{
+"name": "mix-engineer",
+"repository": "bitwize-music-studio/claude-ai-music-skills",
+"repository_url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+"skill_url": "https://github.com/bitwize-music-studio/claude-ai-music-skills/tree/main/skills/mix-engineer",
+"category": "Video, Audio & Visual",
+"description": "AI Music Skills: merapikan stem WAV hasil Suno (cleanup, EQ, kompresi) lalu me-remix ke stereo. Bagian dari plugin bitwize-music, perlu setup repository.",
+"rating": 4
+},
+{
+"name": "mastering-engineer",
+"repository": "bitwize-music-studio/claude-ai-music-skills",
+"repository_url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+"skill_url": "https://github.com/bitwize-music-studio/claude-ai-music-skills/tree/main/skills/mastering-engineer",
+"category": "Video, Audio & Visual",
+"description": "AI Music Skills: panduan mastering untuk platform streaming (loudness dan tonal balance). Bagian dari plugin bitwize-music, perlu setup repository.",
+"rating": 4
+},
+{
+"name": "album-art-director",
+"repository": "bitwize-music-studio/claude-ai-music-skills",
+"repository_url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+"skill_url": "https://github.com/bitwize-music-studio/claude-ai-music-skills/tree/main/skills/album-art-director",
+"category": "Video, Audio & Visual",
+"description": "AI Music Skills: konsep visual sampul album dan prompt gambar AI-nya.",
+"rating": 4
+},
+{
+"name": "karpathy-guidelines",
+"repository": "multica-ai/andrej-karpathy-skills",
+"repository_url": "https://github.com/multica-ai/andrej-karpathy-skills",
+"skill_url": "https://github.com/multica-ai/andrej-karpathy-skills/tree/main/skills/karpathy-guidelines",
+"category": "Coding & Engineering",
+"description": "Pedoman coding: pikir dulu, sederhana, ubah seperlunya, dan verifikasi hasil."
+},
+{
+"name": "ponytail",
+"repository": "DietrichGebert/ponytail",
+"repository_url": "https://github.com/DietrichGebert/ponytail",
+"skill_url": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail",
+"category": "Coding & Engineering",
+"description": "Memaksa solusi paling sederhana yang berfungsi (YAGNI)."
+},
+{
+"name": "ponytail-review",
+"repository": "DietrichGebert/ponytail",
+"repository_url": "https://github.com/DietrichGebert/ponytail",
+"skill_url": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-review",
+"category": "Coding & Engineering",
+"description": "Review diff khusus untuk mencari kerumitan berlebih."
+},
+{
+"name": "ponytail-audit",
+"repository": "DietrichGebert/ponytail",
+"repository_url": "https://github.com/DietrichGebert/ponytail",
+"skill_url": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-audit",
+"category": "Coding & Engineering",
+"description": "Audit seluruh repo untuk kode yang bisa dibuang atau disederhanakan."
+},
+{
+"name": "ponytail-debt",
+"repository": "DietrichGebert/ponytail",
+"repository_url": "https://github.com/DietrichGebert/ponytail",
+"skill_url": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-debt",
+"category": "Coding & Engineering",
+"description": "Mengumpulkan catatan jalan pintas menjadi daftar utang teknis."
+},
+{
+"name": "ponytail-gain",
+"repository": "DietrichGebert/ponytail",
+"repository_url": "https://github.com/DietrichGebert/ponytail",
+"skill_url": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-gain",
+"category": "Coding & Engineering",
+"description": "Menampilkan ringkasan dampak ponytail dari hasil benchmark."
+},
+{
+"name": "ponytail-help",
+"repository": "DietrichGebert/ponytail",
+"repository_url": "https://github.com/DietrichGebert/ponytail",
+"skill_url": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-help",
+"category": "Coding & Engineering",
+"description": "Kartu bantuan cepat untuk mode dan perintah ponytail."
+},
+{
+"name": "ponytail-task-to-pr",
+"repository": "DietrichGebert/ponytail",
+"repository_url": "https://github.com/DietrichGebert/ponytail",
+"skill_url": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-task-to-pr",
+"category": "Coding & Engineering",
+"description": "Mengerjakan task di worktree terpisah sampai menjadi pull request."
+},
+{
+"name": "remotion-elements",
+"repository": "remotion-dev/skills",
+"repository_url": "https://github.com/remotion-dev/skills",
+"skill_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-elements",
+"category": "Video, Audio & Visual",
+"description": "Memakai elemen siap pakai di proyek Remotion."
+},
+{
+"name": "remotion-license",
+"repository": "remotion-dev/skills",
+"repository_url": "https://github.com/remotion-dev/skills",
+"skill_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-license",
+"category": "Video, Audio & Visual",
+"description": "Informasi dan ketentuan lisensi Remotion."
+},
+{
+"name": "remotion-saas",
+"repository": "remotion-dev/skills",
+"repository_url": "https://github.com/remotion-dev/skills",
+"skill_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-saas",
+"category": "Video, Audio & Visual",
+"description": "Membangun aplikasi SaaS yang merender video dengan Remotion."
+},
+{
+"name": "remotion-upgrade",
+"repository": "remotion-dev/skills",
+"repository_url": "https://github.com/remotion-dev/skills",
+"skill_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-upgrade",
+"category": "Video, Audio & Visual",
+"description": "Memperbarui versi Remotion di proyek."
+},
+{
+"name": "threejs-asset-pipeline",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-asset-pipeline",
+"category": "3D & Motion",
+"description": "Menyiapkan dan mengoptimalkan aset 3D untuk web."
+},
+{
+"name": "threejs-audio",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-audio",
+"category": "3D & Motion",
+"description": "Audio posisional dan efek suara di scene Three.js."
+},
+{
+"name": "threejs-exporters",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-exporters",
+"category": "3D & Motion",
+"description": "Mengekspor scene dan model ke GLTF dan format lain."
+},
+{
+"name": "threejs-geometry",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-geometry",
+"category": "3D & Motion",
+"description": "Membuat dan mengolah geometri, termasuk instancing."
+},
+{
+"name": "threejs-interaction",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-interaction",
+"category": "3D & Motion",
+"description": "Raycasting, kontrol kamera, dan input pengguna."
+},
+{
+"name": "threejs-labels",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-labels",
+"category": "3D & Motion",
+"description": "Label dan anotasi teks di scene 3D."
+},
+{
+"name": "threejs-lighting",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-lighting",
+"category": "3D & Motion",
+"description": "Jenis lampu, bayangan, dan pencahayaan lingkungan."
+},
+{
+"name": "threejs-loaders",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-loaders",
+"category": "3D & Motion",
+"description": "Memuat model, tekstur, dan aset lain."
+},
+{
+"name": "threejs-materials",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-materials",
+"category": "3D & Motion",
+"description": "Material PBR dan jenis material Three.js."
+},
+{
+"name": "threejs-physics",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-physics",
+"category": "3D & Motion",
+"description": "Simulasi fisika dan tabrakan."
+},
+{
+"name": "threejs-textures",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-textures",
+"category": "3D & Motion",
+"description": "Tekstur, UV mapping, dan environment map."
+},
+{
+"name": "threejs-webxr",
+"repository": "CloudAI-X/threejs-skills",
+"repository_url": "https://github.com/CloudAI-X/threejs-skills",
+"skill_url": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-webxr",
+"category": "3D & Motion",
+"description": "Pengalaman VR dan AR dengan WebXR."
+},
+{
+"name": "gsap-core",
+"repository": "greensock/gsap-skills",
+"repository_url": "https://github.com/greensock/gsap-skills",
+"skill_url": "https://github.com/greensock/gsap-skills/tree/main/skills/gsap-core",
+"category": "3D & Motion",
+"description": "Dasar tween, easing, dan stagger GSAP."
+},
+{
+"name": "gsap-timeline",
+"repository": "greensock/gsap-skills",
+"repository_url": "https://github.com/greensock/gsap-skills",
+"skill_url": "https://github.com/greensock/gsap-skills/tree/main/skills/gsap-timeline",
+"category": "3D & Motion",
+"description": "Menyusun urutan animasi dengan timeline."
+},
+{
+"name": "gsap-scrolltrigger",
+"repository": "greensock/gsap-skills",
+"repository_url": "https://github.com/greensock/gsap-skills",
+"skill_url": "https://github.com/greensock/gsap-skills/tree/main/skills/gsap-scrolltrigger",
+"category": "3D & Motion",
+"description": "Animasi yang digerakkan oleh scroll."
+},
+{
+"name": "gsap-plugins",
+"repository": "greensock/gsap-skills",
+"repository_url": "https://github.com/greensock/gsap-skills",
+"skill_url": "https://github.com/greensock/gsap-skills/tree/main/skills/gsap-plugins",
+"category": "3D & Motion",
+"description": "Memakai plugin resmi GSAP."
+},
+{
+"name": "gsap-react",
+"repository": "greensock/gsap-skills",
+"repository_url": "https://github.com/greensock/gsap-skills",
+"skill_url": "https://github.com/greensock/gsap-skills/tree/main/skills/gsap-react",
+"category": "3D & Motion",
+"description": "GSAP di React dan Next.js."
+},
+{
+"name": "gsap-frameworks",
+"repository": "greensock/gsap-skills",
+"repository_url": "https://github.com/greensock/gsap-skills",
+"skill_url": "https://github.com/greensock/gsap-skills/tree/main/skills/gsap-frameworks",
+"category": "3D & Motion",
+"description": "GSAP di Vue, Svelte, dan framework lain."
+},
+{
+"name": "gsap-performance",
+"repository": "greensock/gsap-skills",
+"repository_url": "https://github.com/greensock/gsap-skills",
+"skill_url": "https://github.com/greensock/gsap-skills/tree/main/skills/gsap-performance",
+"category": "3D & Motion",
+"description": "Menjaga animasi GSAP tetap mulus."
+},
+{
+"name": "gsap-utils",
+"repository": "greensock/gsap-skills",
+"repository_url": "https://github.com/greensock/gsap-skills",
+"skill_url": "https://github.com/greensock/gsap-skills/tree/main/skills/gsap-utils",
+"category": "3D & Motion",
+"description": "Fungsi utilitas gsap.utils."
+},
+{
+"name": "figma",
+"repository": "heygen-com/hyperframes",
+"repository_url": "https://github.com/heygen-com/hyperframes",
+"skill_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/figma",
+"category": "Video, Audio & Visual",
+"description": "Membawa desain Figma ke komposisi HyperFrames."
+},
+{
+"name": "ffmpeg-skill",
+"repository": "kajisho5/ffmpeg-skill",
+"repository_url": "https://github.com/kajisho5/ffmpeg-skill",
+"skill_url": "https://github.com/kajisho5/ffmpeg-skill/tree/main/skills/ffmpeg-skill",
+"category": "Video, Audio & Visual",
+"description": "Edit video dan audio lokal dengan FFmpeg: potong, caption, reframe, loudness, dan ekspor."
+},
+{
+"name": "ghost-editor",
+"repository": "kurbaitaev/ghost-editor",
+"repository_url": "https://github.com/kurbaitaev/ghost-editor",
+"skill_url": "https://github.com/kurbaitaev/ghost-editor",
+"category": "Video, Audio & Visual",
+"description": "Mengubah rekaman orang bicara menjadi reel vertikal. Butuh Mac, pasang global."
+}
+]
+}

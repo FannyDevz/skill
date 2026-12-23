@@ -1,0 +1,10 @@
+{
+  "name": "aio-animation",
+  "version": "1.0.0",
+  "description": "Skill animasi: Remotion, Three.js, GSAP",
+  "dependencies": [
+    "remotion",
+    "threejs",
+    "gsap-skills"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "aio",
+  "version": "1.0.0",
+  "description": "Semua sekaligus: coding, animasi, video",
+  "dependencies": [
+    "aio-coding",
+    "aio-animation",
+    "aio-video"
+  ]
+}

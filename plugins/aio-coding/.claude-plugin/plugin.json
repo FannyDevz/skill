@@ -1,0 +1,9 @@
+{
+  "name": "aio-coding",
+  "version": "1.0.0",
+  "description": "Skill wajib coding",
+  "dependencies": [
+    "andrej-karpathy-skills",
+    "ponytail"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "name": "skill-aio",
+  "description": "Kumpulan skill AI all-in-one",
+  "owner": {
+    "name": "skill-aio"
+  },
+  "plugins": [
+    {
+      "name": "mulai",
+      "source": "./plugins/mulai",
+      "description": "Pemilih skill: tanya, centang, pasang",
+      "category": "bundle"
+    },
+    {
+      "name": "aio",
+      "source": "./plugins/aio",
+      "description": "Semua sekaligus: coding + animasi",
+      "category": "bundle"
+    },
+    {
+      "name": "aio-coding",
+      "source": "./plugins/aio-coding",
+      "description": "Skill wajib coding",
+      "category": "bundle"
+    },
+    {
+      "name": "aio-animation",
+      "source": "./plugins/aio-animation",
+      "description": "Skill animasi: Remotion, Three.js, GSAP",
+      "category": "bundle"
+    },
+    {
+      "name": "my-skills",
+      "source": "./plugins/my-skills",
+      "description": "Skill buatan sendiri",
+      "category": "custom"
+    },
+    {
+      "name": "andrej-karpathy-skills",
+      "source": {
+        "source": "github",
+        "repo": "multica-ai/andrej-karpathy-skills",
+        "sha": "2c606141936f1eeef17fa3043a72095b4765b9c2"
+      },
+      "description": "Pedoman coding ala Karpathy",
+      "category": "coding"
+    },
+    {
+      "name": "ponytail",
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail",
+        "sha": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+      },
+      "description": "Solusi paling sederhana yang jalan (YAGNI)",
+      "category": "coding"
+    },
+    {
+      "name": "superpowers",
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers",
+        "sha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+      },
+      "description": "Opsional: TDD, debugging, planning",
+      "category": "coding"
+    },
+    {
+      "name": "remotion",
+      "source": {
+        "source": "github",
+        "repo": "remotion-dev/skills",
+        "sha": "2d814248b8204fd4ee081ec67a8d334f020a3b88"
+      },
+      "description": "Video dan animasi dengan React",
+      "category": "animation",
+      "strict": false,
+      "skills": [
+        "./skills/"
+      ]
+    },
+    {
+      "name": "threejs",
+      "source": {
+        "source": "github",
+        "repo": "CloudAI-X/threejs-skills",
+        "sha": "208aaaf983468db1eb9d110ad3cb53afbd0039eb"
+      },
+      "description": "Grafis 3D di web",
+      "category": "animation",
+      "strict": false,
+      "skills": [
+        "./skills/"
+      ]
+    },
+    {
+      "name": "gsap-skills",
+      "source": {
+        "source": "github",
+        "repo": "greensock/gsap-skills",
+        "sha": "aed9cfd3277740755f6bfc1155c7aa645403b760"
+      },
+      "description": "Animasi web dengan GSAP",
+      "category": "animation"
+    },
+    {
+      "name": "aio-video",
+      "source": "./plugins/aio-video",
+      "description": "Skill video: HyperFrames, FFmpeg, yt-dlp, ghost-editor",
+      "category": "bundle"
+    },
+    {
+      "name": "hyperframes",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/heygen-com/hyperframes.git",
+        "path": "skills",
+        "ref": "main",
+        "sha": "2d96e28ff3a39d8369ae182e387bc4883cb0f5d5"
+      },
+      "description": "Bikin dan edit video dari HTML",
+      "category": "video",
+      "skills": [
+        "./hyperframes",
+        "./hyperframes-cli",
+        "./hyperframes-registry",
+        "./media-use",
+        "./reverse-any-video",
+        "./style-sampling",
+        "./figma",
+        "./slideshow",
+        "./remotion-to-hyperframes"
+      ]
+    },
+    {
+      "name": "ffmpeg-skill",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/kajisho5/ffmpeg-skill.git",
+        "path": "ffmpeg-skill",
+        "ref": "plugin",
+        "sha": "bbc2dbea331e71ce2480eec57c91cd8016f3fe2a"
+      },
+      "description": "Potong, caption, reframe, konversi dengan FFmpeg",
+      "category": "video"
+    },
+    {
+      "name": "yt-dlp",
+      "source": "./plugins/yt-dlp",
+      "description": "Unduh video, audio, subtitle",
+      "category": "video"
+    },
+    {
+      "name": "ghost-editor",
+      "source": "./plugins/ghost-editor",
+      "description": "Edit rekaman bicara jadi reel (installer)",
+      "category": "video"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "aio-video",
+  "version": "1.0.0",
+  "description": "Skill video",
+  "dependencies": [
+    "hyperframes",
+    "ffmpeg-skill",
+    "yt-dlp",
+    "ghost-editor"
+  ]
+}
