@@ -9,6 +9,8 @@ claude plugin marketplace add FannyDevz/skill-aio
 claude plugin install mulai@skill-aio
 ```
 
+Memasang `mulai` otomatis memasang skill wajib: `andrej-karpathy-skills` dan `ponytail` (ponytail menjalankan hook otomatis, lihat Catatan).
+
 Di Claude Code, ketik `/mulai:mulai` atau bilang "aku mau bikin ...". Claude menampilkan checklist dari plugin di repo ini dan dari [katalog berkategori](plugins/mulai/skills/mulai/catalog.json) (salinan katalog DyskOS), memasang yang dicentang di proyek itu, lalu kamu jalankan `/reload-plugins`. Skill katalog dipasang lewat `npx skills add` (butuh Node) dan tidak di-pin.
 
 ## Pasang langsung tanpa memilih

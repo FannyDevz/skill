@@ -7,6 +7,8 @@ description: Pilih dan pasang skill AI dari marketplace skill-aio dan katalog 26
 
 Jawab dalam bahasa user.
 
+Skill wajib (`andrej-karpathy-skills`, `ponytail`) ikut terpasang bersama `mulai`, jadi jangan ditawarkan. Kalau salah satunya tidak ada di `claude plugin list`, pasang dengan `claude plugin install <nama>@skill-aio`.
+
 ## 1. Kumpulkan pilihan
 
 - Kalau user belum bilang mau bikin apa, tanyakan dulu.

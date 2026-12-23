@@ -1,5 +1,9 @@
 {
   "name": "mulai",
-  "version": "1.0.0",
-  "description": "Tanya mau bikin apa, lalu tawarkan skill lewat checklist"
+  "version": "1.1.0",
+  "description": "Tanya mau bikin apa, lalu tawarkan skill lewat checklist",
+  "dependencies": [
+    "andrej-karpathy-skills",
+    "ponytail"
+  ]
 }
